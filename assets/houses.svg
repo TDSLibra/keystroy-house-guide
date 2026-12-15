@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 390" fill="none" stroke="#214941" stroke-linejoin="round" stroke-linecap="round">
+ <title>Два способа построить дом</title>
+ <desc>Условный архитектурный рисунок. Дом с двускатной кровлей и одноэтажный дом из двух модулей.</desc>
+ <defs>
+  <pattern id="roof" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><rect width="7" height="7" fill="#397266" stroke="none"/><path d="M2 0V7" stroke="#f2f1e8" stroke-opacity=".46"/></pattern>
+  <pattern id="board" width="5" height="6" patternUnits="userSpaceOnUse"><rect width="5" height="6" fill="#c3cec2" stroke="none"/><path d="M1 0V6" stroke="#608275" stroke-width=".7"/></pattern>
+  <pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(58)"><path d="M0 0V6" stroke-opacity=".45"/></pattern>
+  <g id="pine" stroke-width="1.1"><path fill="#e2e9de" d="M0 0l-10 31 4-2-11 24 7-4-12 23 10-4-16 26 28-10 26 9-16-26 10 5-12-25 7 6L5 28l5 5Z"/><path d="M0 16v90m0-51-11 9m11 11 15 9M0 43l6 5M0 74l-16 10m16-22 12 7"/></g>
+ </defs>
+ <circle cx="442" cy="110" r="76" stroke="none" fill="#e8bb80"/>
+ <g opacity=".38" stroke-width=".9">
+  <path d="M11 139 288 44l279 95M60 257l277 93 262-90M26 150l386 131m-361-8 291 98 268-92M23 246l271-93 306 104M90 292l382-130M205 332l364-124" stroke-dasharray="4 6"/>
+  <path d="M46 93v179m173-244v221m128-129v235m212-190v151M68 227l203 68M270 25v188"/>
+ </g>
+ <g opacity=".86"><use href="#pine" transform="translate(86 63) scale(1.18)"/><use href="#pine" transform="translate(50 110) scale(.83)"/><use href="#pine" transform="translate(382 62) scale(.85)"/><use href="#pine" transform="translate(526 91) scale(1.32)"/><use href="#pine" transform="translate(568 145) scale(.8)"/></g>
+ <path fill="url(#shade)" stroke="none" d="m43 202 175 61 183-61-148-53zM198 278l185 69 205-71-191-61Z"/>
+ <g stroke-width="1.6">
+  <path fill="#e8e7db" d="M69 150v64l125 43v-74l-64-73z"/>
+  <path fill="#faf9ef" d="m69 148 62-45 63 86v66l-125-43z"/>
+  <path fill="url(#board)" d="m194 186 151-51v68l-151 52z"/>
+  <path fill="#ced5c5" d="M57 147 128 95l151-51-68 51Z"/>
+  <path fill="url(#roof)" d="m128 95 151-51 77 94-156 53Z"/>
+  <path fill="#fffdf4" d="M54 147 128 92l74 96-3 6-71-94-71 52z"/>
+  <path fill="#284f4c" d="m199 188 157-53v6l-157 54z"/>
+  <path fill="#32605b" d="M83 168v42l41 14v-42zm54 19v42l37 13v-42zm81 8v41l36-12v-41zm62-22v40l39-13v-41z"/>
+  <path stroke="#d3e3d9" d="M104 176v40m51-22v41m82-46v40m62-62v40"/>
+  <path d="M64 213v6l130 44 157-53v-7l-157 54Z" fill="#afbfb0"/>
+  <path d="m83 157 90 31m-60-40 31 10m-25-25 18 6" stroke-width=".8"/>
+ </g>
+ <g stroke-width="1.5">
+  <path fill="#f5f2e8" d="m247 210 144-49 170 58-142 51z"/>
+  <path fill="#e1e6d7" d="m247 210 172 60v64l-172-59z"/>
+  <path fill="url(#board)" d="m419 270 142-51v64l-142 51z"/>
+  <path d="m242 206 150-52 175 60-148 52z" fill="#98b5a8"/>
+  <path d="m259 206 133-45 157 53-130 45z" fill="#d1dcd2"/>
+  <path d="m326 233 130-46M387 251l130-45" stroke-width="1"/>
+  <path d="m242 206 177 60 148-52v8l-148 52-177-61z" fill="#29534c"/>
+  <path d="m259 229 75 26v46l-75-26zm87 30 57 20v45l-57-20zm105 19 39-14v34l-39 14zm55-20 35-13v35l-35 13z" fill="#35635b"/>
+  <path d="M284 238v45m25-36v45m56-26v44m19-38v45m87-46v34m52-53v34" stroke="#e3efe3"/>
+  <path d="m247 274-27 10 171 60 28-10z" fill="#e9cfa4"/>
+  <path d="m221 284 170 60 170-60v7l-170 60-170-60z" fill="#b8c6b6"/>
+  <path d="m249 281 26 9m-6-2 7-2m20 10 7-2m20 11 7-3m20 12 7-3m20 12 7-3" stroke-width=".8"/>
+ </g>
+ <g stroke-width=".95"><path d="M68 235v13m125 31v13M62 238l138 48m238 66v12m127-58v13m-133 42 141-51"/><path d="m64 244 8-7m117 49 8-7m237 76 8 7m119-52 8 7"/></g>
+</svg>

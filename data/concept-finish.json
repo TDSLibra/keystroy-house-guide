@@ -1,0 +1,36 @@
+{
+  "id": "concept-finish",
+  "as_of": "2026-12-15",
+  "provider": "Кейстрой",
+  "market": "Санкт-Петербург и Ленинградская область",
+  "technology": "modular_frame",
+  "project": "Концепт",
+  "package": "С чистовой отделкой",
+  "area": {
+    "inside_m2": 103,
+    "inside_definition": "Тёплая площадь всех внутренних помещений",
+    "total_m2": 131,
+    "total_definition": "Включает крыльцо и террасу по карточке проекта"
+  },
+  "price": {
+    "type": "listed",
+    "rub": 12989000
+  },
+  "scope": {
+    "foundation": "included",
+    "delivery": "extra",
+    "assembly": "included",
+    "internal_networks": "included",
+    "external_networks": "extra",
+    "facade": "included",
+    "interior": "included",
+    "heating": "unknown"
+  },
+  "included_details": "Свайный фундамент, монтаж модулей на участке, утеплённые пол, стены и кровля, фасад, кровельное покрытие, водосток, окна, наружные двери. Отделка помещений, межкомнатные двери, электрика, разводка воды и канализации, вентиляция, сантехника, накопительный водонагреватель и терраса.",
+  "limitations": "Монтаж подтверждён общим каталогом. Отопление и наружное освещение требуют уточнения в договоре. Основание по грунту. Заезд, скважина, септик и подключение электричества отдельно. Проверить кран.",
+  "price_source": "https://keystroy.ru/proekty/proekt-konczept/",
+  "additional_sources": [
+    "https://keystroy.ru/proekty/modulnye-doma/",
+    "https://keystroy.ru/"
+  ]
+}

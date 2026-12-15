@@ -1,0 +1,36 @@
+{
+  "id": "dub-657-box",
+  "as_of": "2026-12-15",
+  "provider": "Кейстрой",
+  "market": "Санкт-Петербург и Ленинградская область",
+  "technology": "aerated_concrete",
+  "project": "Дубровский №657",
+  "package": "Коробка",
+  "area": {
+    "inside_m2": 101,
+    "inside_definition": "Тёплая площадь всех внутренних помещений",
+    "total_m2": 126,
+    "total_definition": "С террасами и балконами по карточке проекта"
+  },
+  "price": {
+    "type": "from",
+    "rub": 7150699
+  },
+  "scope": {
+    "foundation": "included",
+    "delivery": "unknown",
+    "assembly": "not_applicable",
+    "internal_networks": "next_package",
+    "external_networks": "unknown",
+    "facade": "next_package",
+    "interior": "unknown",
+    "heating": "next_package"
+  },
+  "included_details": "Фундамент, стены и перегородки из газобетона, перекрытия, кровля, организация работ и надзор.",
+  "limitations": "Доставка материалов, разгрузка, наружные сети и подготовка участка требуют уточнения. Сборка объёмных модулей неприменима. Состав основания зависит от участка. Окна указаны со следующего уровня. Инженерия и фасад перечислены в White Box.",
+  "price_source": "https://keystroy.ru/proekty/proekt-dubrovskij/",
+  "additional_sources": [
+    "https://keystroy.ru/proekty/doma-iz-gazobetona/",
+    "https://keystroy.ru/"
+  ]
+}

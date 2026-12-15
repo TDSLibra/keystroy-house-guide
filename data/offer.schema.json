@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Одно предложение по одной версии проекта и комплектации",
+  "description": "Наблюдение публичной страницы. Валюта RUB, единица площади м². Дата проверки не задаёт срок действия цены.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "market": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "technology": {
+      "enum": [
+        "aerated_concrete",
+        "modular_frame"
+      ]
+    },
+    "project": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "package": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "area": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "inside_m2": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "inside_definition": {
+          "type": "string",
+          "minLength": 2,
+          "pattern": "\\S"
+        },
+        "total_m2": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "total_definition": {
+          "type": "string",
+          "minLength": 2,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "inside_m2",
+        "inside_definition",
+        "total_m2",
+        "total_definition"
+      ]
+    },
+    "price": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "enum": [
+                "from",
+                "listed",
+                "approx"
+              ]
+            },
+            "rub": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "type",
+            "rub"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "unconfirmed"
+            },
+            "rub": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "type",
+            "rub"
+          ]
+        }
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "foundation": {
+          "$ref": "#/$defs/line"
+        },
+        "delivery": {
+          "$ref": "#/$defs/line"
+        },
+        "assembly": {
+          "$ref": "#/$defs/line"
+        },
+        "internal_networks": {
+          "$ref": "#/$defs/line"
+        },
+        "external_networks": {
+          "$ref": "#/$defs/line"
+        },
+        "facade": {
+          "$ref": "#/$defs/line"
+        },
+        "interior": {
+          "$ref": "#/$defs/line"
+        },
+        "heating": {
+          "$ref": "#/$defs/line"
+        }
+      },
+      "required": [
+        "foundation",
+        "delivery",
+        "assembly",
+        "internal_networks",
+        "external_networks",
+        "facade",
+        "interior",
+        "heating"
+      ]
+    },
+    "included_details": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 2,
+      "pattern": "\\S"
+    },
+    "price_source": {
+      "type": "string",
+      "pattern": "^https://[^/\\s]+/[^\\s]*$"
+    },
+    "additional_sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://[^/\\s]+/[^\\s]*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "as_of",
+    "provider",
+    "market",
+    "technology",
+    "project",
+    "package",
+    "area",
+    "price",
+    "scope",
+    "included_details",
+    "limitations",
+    "price_source",
+    "additional_sources"
+  ],
+  "$defs": {
+    "line": {
+      "enum": [
+        "included",
+        "extra",
+        "next_package",
+        "partial",
+        "unknown",
+        "not_applicable"
+      ],
+      "description": "included — включено, extra — отдельный расчёт, next_package — названо на более высоком уровне, partial — часть работ, unknown — нет подтверждения, not_applicable — строка неприменима."
+    }
+  }
+}

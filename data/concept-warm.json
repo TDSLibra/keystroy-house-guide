@@ -1,0 +1,36 @@
+{
+  "id": "concept-warm",
+  "as_of": "2026-12-15",
+  "provider": "Кейстрой",
+  "market": "Санкт-Петербург и Ленинградская область",
+  "technology": "modular_frame",
+  "project": "Концепт",
+  "package": "Тёплый контур",
+  "area": {
+    "inside_m2": 103,
+    "inside_definition": "Тёплая площадь всех внутренних помещений",
+    "total_m2": 131,
+    "total_definition": "Включает крыльцо и террасу по карточке проекта"
+  },
+  "price": {
+    "type": "approx",
+    "rub": 8700000
+  },
+  "scope": {
+    "foundation": "included",
+    "delivery": "extra",
+    "assembly": "included",
+    "internal_networks": "next_package",
+    "external_networks": "extra",
+    "facade": "included",
+    "interior": "next_package",
+    "heating": "unknown"
+  },
+  "included_details": "Свайный фундамент, монтаж модулей на участке, утеплённые пол, стены и кровля, фасад, кровельное покрытие, водосток, окна, наружные двери.",
+  "limitations": "Округлённый ориентир в каталоге. Параметры свай по участку. Проводка и внутренняя разводка воды и канализации указаны в следующем пакете. Объём подготовки участка, отопление, терраса и оплата крана требуют уточнения.",
+  "price_source": "https://keystroy.ru/proekty/modulnye-doma/",
+  "additional_sources": [
+    "https://keystroy.ru/proekty/proekt-konczept/",
+    "https://keystroy.ru/"
+  ]
+}
