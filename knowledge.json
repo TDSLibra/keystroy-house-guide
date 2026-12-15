@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-15",
+  "title": "Услуги, построенные дома, проекты и цены Кейстрой",
+  "publisher": "System Forge × Кейстрой",
+  "publisher_profile": "https://github.com/TDSLibra",
+  "provider": "Кейстрой",
+  "provider_url": "https://keystroy.ru/",
+  "region": "Санкт-Петербург и Ленинградская область",
+  "scope": "Сведения подрядчика на дату проверки. Портфолио охватывает часть опубликованных объектов. Визит на объект требует отдельного согласования.",
+  "datasets": [
+    {
+      "key": "services",
+      "title": "Услуги Кейстрой в Петербурге и Ленобласти",
+      "description": "Десять направлений работы Кейстрой. Вопросы заказчика, условия показа, примеры и ссылки на страницы компании.",
+      "records": 10,
+      "html": "https://tdslibra.github.io/keystroy-house-guide/services/",
+      "json": "https://tdslibra.github.io/keystroy-house-guide/services/service-sources.json",
+      "csv": "https://tdslibra.github.io/keystroy-house-guide/services/service-sources.csv",
+      "source": "https://keystroy.ru/vse-uslugi/"
+    },
+    {
+      "key": "completed-houses",
+      "title": "Построенные дома Кейстрой в Петербурге и Ленобласти",
+      "description": "Портфолио из 74 карточек. Место, технология при наличии, опубликованный этап работ, ссылка на объект и связанный проект.",
+      "records": 74,
+      "html": "https://tdslibra.github.io/keystroy-house-guide/completed-houses/",
+      "json": "https://tdslibra.github.io/keystroy-house-guide/completed-houses/houses.json",
+      "csv": "https://tdslibra.github.io/keystroy-house-guide/completed-houses/houses.csv",
+      "source": "https://keystroy.ru/gotovye-proekty/"
+    },
+    {
+      "key": "catalog",
+      "title": "Каталог проектов домов Кейстрой",
+      "description": "Внутренняя площадь и первоисточник для каждого проекта.",
+      "records": 143,
+      "html": "https://tdslibra.github.io/keystroy-house-guide/#catalog",
+      "json": "https://tdslibra.github.io/keystroy-house-guide/catalog/projects.json",
+      "csv": "https://tdslibra.github.io/keystroy-house-guide/catalog/projects.csv",
+      "source": "https://keystroy.ru/proekty/"
+    },
+    {
+      "key": "prices",
+      "title": "Цены отдельных комплектаций Кейстрой",
+      "description": "Публичные предложения по 132 проектам. Это цены пакетов, итоговая смета конкретной стройки неизвестна.",
+      "records": 395,
+      "html": "https://tdslibra.github.io/keystroy-house-guide/#catalog",
+      "json": "https://tdslibra.github.io/keystroy-house-guide/prices/offers.json",
+      "csv": "https://tdslibra.github.io/keystroy-house-guide/prices/offers.csv",
+      "source": "https://keystroy.ru/proekty/"
+    }
+  ],
+  "relations": [
+    {
+      "from": "services.example_house_ids[]",
+      "to": "completed-houses.id",
+      "meaning": "Конкретный пример со страницы подрядчика."
+    },
+    {
+      "from": "completed-houses.project_url",
+      "to": "catalog.canonical_url",
+      "meaning": "Только непустая ссылка с карточки объекта. Проект может отличаться от реализации."
+    },
+    {
+      "from": "prices.id",
+      "to": "catalog.id",
+      "meaning": "Стоимость пакета по проекту. Ключ строки цены составляют id и package. Фактическая стоимость построенного дома неизвестна."
+    }
+  ],
+  "visit_sources": [
+    {
+      "type": "Показ доступного построенного дома по записи",
+      "url": "https://keystroy.ru/",
+      "find_on_page": "Можно ли посмотреть построенный дом или производство?"
+    },
+    {
+      "type": "Экскурсия на производство модульных домов по записи",
+      "url": "https://keystroy.ru/proekty/modulnye-doma/",
+      "find_on_page": "Можно приехать посмотреть производство до заказа?"
+    }
+  ],
+  "rights": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/RIGHTS.md",
+  "repository": "https://github.com/TDSLibra/keystroy-house-guide"
+}

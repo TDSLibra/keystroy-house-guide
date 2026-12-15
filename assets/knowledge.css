@@ -1,0 +1,28 @@
+.kb-title{padding-block:clamp(35px,5vw,71px) 32px}
+.kb-title h1{max-width:970px;font-size:clamp(44px,5.7vw,76px)}
+.kb-title .lead{max-width:810px}
+.kb-title .links{margin-top:20px}
+.kb-nav{display:flex;gap:9px 23px;flex-wrap:wrap;font-size:15px;line-height:1.7;margin:26px 0 35px}
+.kb-visit{background:var(--mist);padding:24px 0}
+.kb-visit .wrap,.kb-item{display:grid;grid-template-columns:1fr 2.3fr;gap:4%}
+.kb-visit h2,.kb-item h2{font-size:clamp(25px,2.3vw,33px);letter-spacing:-.028em;line-height:1.13}
+.kb-item{padding-block:34px;border-top:1px solid var(--rule);scroll-margin-top:15px}
+.kb-item h3{font-family:inherit;font-size:19px;line-height:1.38;font-weight:600;letter-spacing:-.25px}
+.kb-item p,.kb-item li{margin-top:10px}
+.kb-item ul{padding-left:20px}
+.kb-item .small,.kb-visit .small,.kb-card p{font-size:15px;color:var(--soft)}
+.kb-item .small{padding-left:15px;border-left:3px solid #b07c46;margin-top:17px}
+.kb-item:target,.kb-card:target{background:#f0eee0}
+.kb-filter{display:grid;gap:18px;grid-template-columns:1.6fr 1fr auto auto;align-items:end;font-weight:550;font-size:15px;padding:30px 0 22px}
+.kb-filter[hidden],.kb-card[hidden]{display:none}
+.kb-filter button{height:48px;padding:0 22px}.kb-filter output{padding:12px 0;font-variant-numeric:tabular-nums}
+.kb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:3%;padding-bottom:55px}
+.kb-card{padding:23px 0 26px;border-top:1px solid var(--rule);scroll-margin-top:20px;display:flex;flex-direction:column;gap:8px;overflow-wrap:anywhere}
+.kb-card h2{font-size:27px;letter-spacing:-.02em;line-height:1.15}
+.kb-card .kind{color:var(--gold);font-weight:600;font-size:13px}
+.kb-card .location{color:var(--ink);font-size:17px}
+.kb-card .actions{margin-top:auto;padding-top:9px;gap:10px 17px;font-size:14px}
+.kb-empty{padding:18px 0 30px}
+@media(max-width:900px){.kb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kb-filter{grid-template-columns:1.35fr 1fr}.kb-filter button{justify-self:start}}
+@media(max-width:650px){.kb-grid,.kb-item,.kb-visit .wrap{grid-template-columns:1fr;gap:13px}.kb-grid{row-gap:0}.kb-filter label{grid-column:1/-1}.kb-filter{gap:12px}.kb-filter output{text-align:right}.kb-nav{margin-bottom:24px}.kb-item{padding:24px 0}.kb-title .links{gap:13px 20px}.kb-card{padding-block:20px}}
+@media print{.kb-filter,.kb-nav{display:none}.kb-card,.kb-item{break-inside:avoid}.kb-grid{display:block}}

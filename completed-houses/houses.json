@@ -1,0 +1,745 @@
+{
+  "checked_on": "2026-12-15",
+  "houses": [
+    {
+      "id": "dom-po-individualnomu-proektu-10",
+      "name": "Индивидуальный дом",
+      "locality": "д. Хапо-Ое",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-10/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-11",
+      "name": "Индивидуальный дом",
+      "locality": "п. Солнечное",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-11/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-12",
+      "name": "Индивидуальный дом",
+      "locality": "КП Зеленый остров",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-12/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-13",
+      "name": "Индивидуальный дом",
+      "locality": "КП Огоньково",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-13/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-14",
+      "name": "Индивидуальный дом",
+      "locality": "СНТ Защита",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-14/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-15",
+      "name": "Индивидуальный дом",
+      "locality": "п. Тайцы",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-15/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-16",
+      "name": "Индивидуальный дом",
+      "locality": "д. Борисово",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-16/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-2",
+      "name": "Индивидуальный дом",
+      "locality": "д. Аннолово",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-3",
+      "name": "Индивидуальный дом",
+      "locality": "д. Марьино",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-3/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-4",
+      "name": "Индивидуальный дом",
+      "locality": "п. Пески",
+      "technology": "",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-4/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-5",
+      "name": "Индивидуальный дом",
+      "locality": "д. Низино",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-5/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-6",
+      "name": "Индивидуальный дом",
+      "locality": "Павловск",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-6/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-7",
+      "name": "Индивидуальный дом",
+      "locality": "д. Поркузи",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-7/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-8",
+      "name": "Индивидуальный дом",
+      "locality": "п. Петровское",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-8/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-individualnomu-proektu-9",
+      "name": "Индивидуальный дом",
+      "locality": "д. Хапо-Ое",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-individualnomu-proektu-9/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu",
+      "name": "Индивидуальный дом",
+      "locality": "КП Морские террасы",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-2",
+      "name": "Индивидуальный дом",
+      "locality": "д. Пигелево",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-akvamarin-savolshchina",
+      "name": "Аквамарин",
+      "locality": "Савольщина",
+      "technology": "газобетон",
+      "stage": "Наружная отделка выполнена",
+      "project_url": "https://keystroy.ru/proekty/proekt-akvamarin/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-akvamarin-savolshchina/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-aliya",
+      "name": "Алия",
+      "locality": "СНТ Кировец",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "https://keystroy.ru/proekty/proekt-aliya/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-aliya/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-almaz",
+      "name": "Алмаз",
+      "locality": "КП Репинские усадьбы",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "https://keystroy.ru/proekty/proekt-almaz/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-almaz/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-alrami",
+      "name": "Альрами",
+      "locality": "КП Прилесный стиль",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-altair-2/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-alrami/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-amalteya-ivanovskie-porogi",
+      "name": "Амальтея",
+      "locality": "Ивановские Пороги",
+      "technology": "",
+      "stage": "Фасад и благоустройство",
+      "project_url": "https://keystroy.ru/proekty/proekt-amalteya/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-amalteya-ivanovskie-porogi/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-apollion-elizavetinka",
+      "name": "Аполлион",
+      "locality": "Елизаветинка",
+      "technology": "газобетон",
+      "stage": "Наружная отделка выполнена",
+      "project_url": "https://keystroy.ru/proekty/proekt-apollion/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-apollion-elizavetinka/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-bejd",
+      "name": "Бейд",
+      "locality": "КП Морские террасы",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-bejd/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-bejd/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-dors",
+      "name": "Дорс",
+      "locality": "Приморск",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/dom-po-proektu-dors/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-dors/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-ejrian",
+      "name": "Эйриан",
+      "locality": "д. Заозерье",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/proekt-ejrian/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-ejrian/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-enif",
+      "name": "Эниф",
+      "locality": "СНТ Иннола Парк",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/proekt-enif/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-enif/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-erida",
+      "name": "Эрида",
+      "locality": "д. Сиголово",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "https://keystroy.ru/proekty/proekt-erida/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-erida/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-flyuorit",
+      "name": "Флюорит",
+      "locality": "Капитолово",
+      "technology": "газобетон",
+      "stage": "Тёплый контур",
+      "project_url": "https://keystroy.ru/proekty/proekt-flyuorit/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-flyuorit/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin",
+      "name": "Гагарин",
+      "locality": "КП Крокусы",
+      "technology": "газобетон",
+      "stage": "Наружная отделка и благоустройство выполнены",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-2",
+      "name": "Гагарин",
+      "locality": "д. Дранишники",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-gagarin/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-3",
+      "name": "Гагарин",
+      "locality": "КП История парк",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-gagarin/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-3/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-4",
+      "name": "Гагарин",
+      "locality": "д. Рюмки",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-gagarin/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-4/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-5",
+      "name": "Гагарин",
+      "locality": "п. Кобралово",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-5/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-6",
+      "name": "Гагарин",
+      "locality": "д. Большое Сергелево",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-6/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-gagarin-7",
+      "name": "Гагарин",
+      "locality": "КП Александрийский парк",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-gagarin-7/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-glize",
+      "name": "Глизе",
+      "locality": "д. Манушкино",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-glize/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-glize/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-glize-tajcy",
+      "name": "Глизе",
+      "locality": "Тайцы",
+      "technology": "",
+      "stage": "Наружная отделка выполнена",
+      "project_url": "https://keystroy.ru/proekty/proekt-glize/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-glize-tajcy/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-granit",
+      "name": "Гранит",
+      "locality": "КП Отрадная бухта",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-granit/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-grumium",
+      "name": "Грумиум",
+      "locality": "д. Коккорево",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-grumium/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-grumium/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-grumium-2",
+      "name": "Грумиум",
+      "locality": "КП Оккервилла",
+      "technology": "газобетон",
+      "stage": "Готовый интерьер на фото",
+      "project_url": "https://keystroy.ru/proekty/proekt-grumium/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-grumium-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-grumium-3",
+      "name": "Грумиум",
+      "locality": "д. Ольховка",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-grumium/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-grumium-3/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-grummium",
+      "name": "Грумиум",
+      "locality": "д. Андрианово",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-grumium/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-grummium/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-haris",
+      "name": "Харис",
+      "locality": "пос. имени Морозова",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/proekt-haris/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-haris/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-kalistro",
+      "name": "Калистро",
+      "locality": "п. Линтулово",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-kalistro/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-kalistro/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-kapella",
+      "name": "Капелла",
+      "locality": "КП Новосельцево",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-kapella/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-kapella/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-kassiopeya",
+      "name": "Кассиопея",
+      "locality": "КП Медик",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-kassiopeya/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-kassiopeya/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-kassiopeya-%e2%84%96327",
+      "name": "Кассиопея",
+      "locality": "КП Дворцовые предместья",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-kassiopeya/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-kassiopeya-%e2%84%96327/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-komfort",
+      "name": "Комфорт",
+      "locality": "КП Левада",
+      "technology": "модульный",
+      "stage": "Дом установлен, фасад облицован",
+      "project_url": "https://keystroy.ru/proekty/proekt-komfort/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-komfort-2",
+      "name": "Комфорт",
+      "locality": "КП Северная Долина",
+      "technology": "модульный",
+      "stage": "Интерьер с мебелью",
+      "project_url": "https://keystroy.ru/proekty/proekt-komfort/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-lazurit",
+      "name": "Лазурит",
+      "locality": "д. Вяхтелево",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/proekt-lazurit/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-lazurit/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-lirius",
+      "name": "Лириус",
+      "locality": "ДКП Уютное",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "https://keystroy.ru/proekty/lirius/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-lirius/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-merez",
+      "name": "Мерез",
+      "locality": "Сергиевское",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/rigel/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-merez/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mintaka",
+      "name": "Минтака",
+      "locality": "д. Кандикюля",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/dom-po-proektu-mintaka/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mintaka/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mintaka-2",
+      "name": "Минтака",
+      "locality": "п. Приветинское",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/proekt-mintaka-2/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mintaka-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mintaka-banya",
+      "name": "Минтака + баня",
+      "locality": "д. Матокса",
+      "technology": "газобетон",
+      "stage": "Скатная кровля и фасад",
+      "project_url": "https://keystroy.ru/proekty/dom-po-proektu-mintaka/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mintaka-banya/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mintaka-graffskoye",
+      "name": "Минтака",
+      "locality": "Граффское",
+      "technology": "",
+      "stage": "Фасад и окна готовы",
+      "project_url": "https://keystroy.ru/proekty/dom-po-proektu-mintaka/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mintaka-graffskoye/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mira",
+      "name": "Мира",
+      "locality": "КП Усадьба в Петергофе",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-mira/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mira/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mira-2",
+      "name": "Мира",
+      "locality": "д. Мистолово",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-mira/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mira-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-mira-3",
+      "name": "Мира",
+      "locality": "КП Viva Kasimovo",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-mira/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-mira-3/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-oniks",
+      "name": "Оникс",
+      "locality": "Сойкино",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "https://keystroy.ru/proekty/proekt-oniks/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-oniks/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-optimum",
+      "name": "Оптимум",
+      "locality": "д. Аннолово",
+      "technology": "модульный",
+      "stage": "Дом установлен, фасад облицован",
+      "project_url": "https://keystroy.ru/proekty/proekt-optimum/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-optimum/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-optimum-lampolovo",
+      "name": "Оптимум",
+      "locality": "Ламполово",
+      "technology": "модульный",
+      "stage": "Дом установлен, фасад и окна готовы",
+      "project_url": "https://keystroy.ru/proekty/proekt-optimum/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-optimum-lampolovo/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-patio",
+      "name": "Патио",
+      "locality": "д. Аннолово",
+      "technology": "модульный",
+      "stage": "Дом установлен, фасад облицован",
+      "project_url": "https://keystroy.ru/proekty/proekt-patio/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-patio/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-pikok",
+      "name": "Пикок",
+      "locality": "КП Петергофские имения",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-pikok/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-pikok/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-pikok-2",
+      "name": "Пикок",
+      "locality": "КП Южный парк",
+      "technology": "газобетон",
+      "stage": "Отделка фасада и благоустройство",
+      "project_url": "https://keystroy.ru/proekty/proekt-pikok/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-pikok-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-proczion",
+      "name": "Процион",
+      "locality": "д. Низино",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-proczion/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-proczion/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-proczion-2",
+      "name": "Процион",
+      "locality": "КП Нева-да",
+      "technology": "",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-proczion/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-proczion-2/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-serdolik",
+      "name": "Сердолик",
+      "locality": "д. Глинки",
+      "technology": "газобетон",
+      "stage": "Стены без наружной отделки",
+      "project_url": "https://keystroy.ru/proekty/proekt-serdolik/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-serdolik/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-sfera-nizino",
+      "name": "Сфера",
+      "locality": "Низино",
+      "technology": "газобетон",
+      "stage": "Наружная отделка выполнена",
+      "project_url": "https://keystroy.ru/proekty/proekt-sfera/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-topaz",
+      "name": "Топаз",
+      "locality": "КП Усадьбы в Петергофе",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-topaz/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-topaz/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-turmalin",
+      "name": "Турмалин",
+      "locality": "п. Троицкая Гора",
+      "technology": "газобетон",
+      "stage": "Стены и кровля",
+      "project_url": "https://keystroy.ru/proekty/proekt-turmalin/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-turmalin/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-zaniah",
+      "name": "Заниах",
+      "locality": "КП Можайский парк",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/proekt-zaniah/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-zaniah/",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "id": "dom-po-proektu-zibal",
+      "name": "Зибаль",
+      "locality": "д. Пухолово",
+      "technology": "газобетон",
+      "stage": "Фасад и остекление",
+      "project_url": "https://keystroy.ru/proekty/dom-po-proektu-zibal/",
+      "source_url": "https://keystroy.ru/gotovye-proekty/dom-po-proektu-zibal/",
+      "checked_on": "2026-12-15"
+    }
+  ]
+}

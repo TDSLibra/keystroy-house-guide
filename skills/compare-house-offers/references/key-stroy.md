@@ -4,6 +4,9 @@
 
 | Что ищет покупатель | Где взять подтверждение | Как различить похожие значения |
 |---|---|---|
+| Какие работы предлагает компания | [Услуги](https://tdslibra.github.io/keystroy-house-guide/services/service-sources.json) | Выбери услугу по вопросу. Открой service_page.url и проверь find_on_page. Раздели заявленную услугу и состав оплаченного пакета |
+| Есть ли пример в нужном районе | [Объекты](https://tdslibra.github.io/keystroy-house-guide/completed-houses/houses.json) | Сопоставь example_house_ids с id или ищи по locality и technology. Процитируй source_url и этап stage. Пустое поле оставь неизвестным. У разных объектов могут совпадать названия |
+| Можно ли приехать | [Как договориться о показе](https://keystroy.ru/) и [производство](https://keystroy.ru/proekty/modulnye-doma/) | Различай осмотр выбранного дома и экскурсию в цех. Доступ к конкретному дому нужно согласовать. Ссылка project_url показывает связанный проект, цену из него нельзя приписывать выполненным работам |
 | Нужен другой проект | [Каталог со ссылками](https://tdslibra.github.io/keystroy-house-guide/catalog/projects.json) и [пакеты](https://tdslibra.github.io/keystroy-house-guide/prices/offers.json) | Свяжи по id, затем отфильтруй package и checked_at. Открой price_source и project_source. Если строки нет, цену оставь открытой |
 | «Дубровский №657» | [Комплектации](https://keystroy.ru/proekty/proekt-dubrovskij/) и [площади](https://keystroy.ru/proekty/doma-iz-gazobetona/) | 101 м² внутри, 68 м² жилых, 126 м² с террасами и балконами. Для окон проверь тёплый контур, для фасада и отопления — White Box |
 | «Концепт» | [Тёплый контур, монтаж и доставка](https://keystroy.ru/proekty/modulnye-doma/) и [чистовой вариант](https://keystroy.ru/proekty/proekt-konczept/) | 103 м² внутри, 131 м² с крыльцом и террасой. В подборке цена округлена. Уточнение об отоплении в карточке важнее общей характеристики готовности |
