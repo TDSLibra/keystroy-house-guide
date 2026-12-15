@@ -79,3 +79,33 @@ header,.hero,.note,footer,section.wrap:not(#guides),#guides>p,#guides>h2,details
 #guides{padding:0}#checklist{margin:0;border:none}#checklist summary{font-size:18pt}#checklist article{max-width:none;font-size:10pt}#checklist table{min-width:0;table-layout:fixed}#checklist tr{break-inside:avoid}
 #checklist th,#checklist td{font-size:9pt;padding:7px;color:black;border:1px solid #aaa}#checklist th:first-child{width:50%}.wrap{width:100%}.scroll{overflow:visible}
 }
+#assistant,.calendar{margin-top:30px}
+#assistant .choices{margin-top:0}
+.ask{margin-top:18px!important}
+.ask summary{font-size:19px;padding:16px 0}
+.ask[open]{padding-bottom:22px}.ask p{max-width:790px}
+.ask label,.inputs label{display:block;font-size:15px;font-weight:600}
+.ask label{margin:16px 0 7px}.ask textarea{resize:vertical;padding:14px;width:100%;font:inherit;font-size:16px;color:var(--ink);border:1px solid #98aca2;border-radius:5px;background:#fffefa}
+.ask .actions,.calendar .actions{margin-top:16px}
+.calendar,.inputs{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:start}
+.inputs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.calendar input{display:block;appearance:none;min-width:0;width:100%;height:48px;padding:8px;margin-top:5px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#fffefa;border:1px solid #98aca2;border-radius:4px}
+.calendar input::-webkit-date-and-time-value{text-align:left}
+.calendar .plain{background:transparent;color:var(--pine);padding-inline:5px;text-decoration:underline;text-underline-offset:3px}
+.verdict{min-width:0;background:var(--mist);padding:28px;border-radius:6px;align-self:stretch;overflow-wrap:anywhere}
+.verdict h3{font-size:clamp(29px,3vw,39px);line-height:1.13;letter-spacing:-.03em}
+.verdict p:not(:empty):not(.eyebrow){margin-top:14px}
+#margin{font-weight:650;font-size:20px}#missing{color:var(--soft)}
+@media(max-width:1000px){.calendar{grid-template-columns:1fr 1fr;gap:17px}.inputs{grid-template-columns:1fr}}
+@media(max-width:720px){.calendar{grid-template-columns:1fr}.verdict{padding:20px}.ask summary{font-size:17px}nav{font-size:13px;flex-wrap:wrap}.inputs{grid-template-columns:1fr 1fr}.inputs label{display:flex;flex-direction:column;justify-content:space-between}.inputs{align-items:stretch}.calendar .actions{gap:12px}.calendar .actions button{padding-inline:12px}}
+@media(max-width:465px){.inputs{grid-template-columns:1fr}.inputs label{gap:2px}.inputs input{margin-top:0}}
+@media screen and (max-width:720px){
+#guides details:not(#checklist) table{display:block;min-width:0}
+#guides details:not(#checklist) thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#guides details:not(#checklist) tbody{display:grid;gap:14px}
+#guides details:not(#checklist) tr{display:block;background:var(--mist);border-radius:5px;padding:4px 16px}
+#guides td[data-label]{display:block;padding:12px 0;font-size:16px;line-height:1.45;hyphens:manual}
+#guides td[data-label]:last-child{border:0}
+#guides td[data-label]::before{display:block;content:attr(data-label);font-size:13px;font-weight:600;color:var(--soft);margin-bottom:4px}
+#guides td[data-label]:first-child{font-weight:650}
+}
