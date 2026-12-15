@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "checked_at": "2026-12-15",
   "projects": [
     {
@@ -8,7 +8,8 @@
       "technology": "газобетон",
       "warm_area_m2": 162,
       "canonical_url": "https://keystroy.ru/proekty/5407/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "652",
@@ -16,7 +17,8 @@
       "technology": "газобетон",
       "warm_area_m2": 346,
       "canonical_url": "https://keystroy.ru/proekty/652/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-ain",
@@ -24,7 +26,8 @@
       "technology": "газобетон",
       "warm_area_m2": 95,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-ain/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-dors",
@@ -32,7 +35,8 @@
       "technology": "газобетон",
       "warm_area_m2": 73,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-dors/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-grumium",
@@ -40,7 +44,8 @@
       "technology": "газобетон",
       "warm_area_m2": 166,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-grumium/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-kassiopeya",
@@ -48,7 +53,8 @@
       "technology": "газобетон",
       "warm_area_m2": 158,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-kassiopeya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-merak",
@@ -56,7 +62,8 @@
       "technology": "газобетон",
       "warm_area_m2": 131,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-merak/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-mintaka",
@@ -64,7 +71,8 @@
       "technology": "газобетон",
       "warm_area_m2": 96,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-mintaka/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "dom-po-proektu-zibal",
@@ -72,7 +80,8 @@
       "technology": "газобетон",
       "warm_area_m2": 78,
       "canonical_url": "https://keystroy.ru/proekty/dom-po-proektu-zibal/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "lirius",
@@ -80,7 +89,8 @@
       "technology": "газобетон",
       "warm_area_m2": 244,
       "canonical_url": "https://keystroy.ru/proekty/lirius/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-2",
@@ -88,7 +98,8 @@
       "technology": "газобетон",
       "warm_area_m2": 191.13,
       "canonical_url": "https://keystroy.ru/proekty/proekt-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-641",
@@ -96,7 +107,8 @@
       "technology": "газобетон",
       "warm_area_m2": 303,
       "canonical_url": "https://keystroy.ru/proekty/proekt-641/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-643",
@@ -104,7 +116,8 @@
       "technology": "газобетон",
       "warm_area_m2": 176,
       "canonical_url": "https://keystroy.ru/proekty/proekt-643/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-ahird",
@@ -112,7 +125,8 @@
       "technology": "газобетон",
       "warm_area_m2": 128,
       "canonical_url": "https://keystroy.ru/proekty/proekt-ahird/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-akoya",
@@ -120,7 +134,8 @@
       "technology": "газобетон",
       "warm_area_m2": 171.16,
       "canonical_url": "https://keystroy.ru/proekty/proekt-akoya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-akvamarin",
@@ -128,7 +143,8 @@
       "technology": "газобетон",
       "warm_area_m2": 183,
       "canonical_url": "https://keystroy.ru/proekty/proekt-akvamarin/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-algeti",
@@ -136,7 +152,8 @@
       "technology": "газобетон",
       "warm_area_m2": 199,
       "canonical_url": "https://keystroy.ru/proekty/proekt-algeti/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-aliya",
@@ -144,7 +161,8 @@
       "technology": "газобетон",
       "warm_area_m2": 244,
       "canonical_url": "https://keystroy.ru/proekty/proekt-aliya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-alkor",
@@ -152,7 +170,8 @@
       "technology": "газобетон",
       "warm_area_m2": 79,
       "canonical_url": "https://keystroy.ru/proekty/proekt-alkor/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-allira",
@@ -160,7 +179,8 @@
       "technology": "газобетон",
       "warm_area_m2": 144,
       "canonical_url": "https://keystroy.ru/proekty/proekt-allira/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-almaz",
@@ -168,7 +188,8 @@
       "technology": "газобетон",
       "warm_area_m2": 234,
       "canonical_url": "https://keystroy.ru/proekty/proekt-almaz/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-altair-2",
@@ -176,7 +197,8 @@
       "technology": "газобетон",
       "warm_area_m2": 196,
       "canonical_url": "https://keystroy.ru/proekty/proekt-altair-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-amalteya",
@@ -184,7 +206,8 @@
       "technology": "газобетон",
       "warm_area_m2": 210,
       "canonical_url": "https://keystroy.ru/proekty/proekt-amalteya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-ametist",
@@ -192,7 +215,8 @@
       "technology": "газобетон",
       "warm_area_m2": 244,
       "canonical_url": "https://keystroy.ru/proekty/proekt-ametist/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-antares",
@@ -200,7 +224,8 @@
       "technology": "газобетон",
       "warm_area_m2": 100,
       "canonical_url": "https://keystroy.ru/proekty/proekt-antares/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-apollion",
@@ -208,7 +233,8 @@
       "technology": "газобетон",
       "warm_area_m2": 170,
       "canonical_url": "https://keystroy.ru/proekty/proekt-apollion/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-arktur",
@@ -216,7 +242,8 @@
       "technology": "газобетон",
       "warm_area_m2": 128,
       "canonical_url": "https://keystroy.ru/proekty/proekt-arktur/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-armus",
@@ -224,7 +251,8 @@
       "technology": "газобетон",
       "warm_area_m2": 224,
       "canonical_url": "https://keystroy.ru/proekty/proekt-armus/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-astrida",
@@ -232,7 +260,8 @@
       "technology": "газобетон",
       "warm_area_m2": 170.9,
       "canonical_url": "https://keystroy.ru/proekty/proekt-astrida/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-avior",
@@ -240,7 +269,8 @@
       "technology": "газобетон",
       "warm_area_m2": 151,
       "canonical_url": "https://keystroy.ru/proekty/proekt-avior/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-azellyus",
@@ -248,7 +278,8 @@
       "technology": "газобетон",
       "warm_area_m2": 161,
       "canonical_url": "https://keystroy.ru/proekty/proekt-azellyus/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-azurit",
@@ -256,7 +287,8 @@
       "technology": "газобетон",
       "warm_area_m2": 154,
       "canonical_url": "https://keystroy.ru/proekty/proekt-azurit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-balans",
@@ -264,7 +296,8 @@
       "technology": "модульный",
       "warm_area_m2": 62,
       "canonical_url": "https://keystroy.ru/proekty/proekt-balans/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-bazis",
@@ -272,7 +305,8 @@
       "technology": "модульный",
       "warm_area_m2": 36,
       "canonical_url": "https://keystroy.ru/proekty/proekt-bazis/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-bejd",
@@ -280,7 +314,8 @@
       "technology": "газобетон",
       "warm_area_m2": 168,
       "canonical_url": "https://keystroy.ru/proekty/proekt-bejd/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-beta",
@@ -288,7 +323,8 @@
       "technology": "газобетон",
       "warm_area_m2": 65,
       "canonical_url": "https://keystroy.ru/proekty/proekt-beta/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-biham-2",
@@ -296,7 +332,8 @@
       "technology": "газобетон",
       "warm_area_m2": 189,
       "canonical_url": "https://keystroy.ru/proekty/proekt-biham-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-biham",
@@ -304,7 +341,8 @@
       "technology": "газобетон",
       "warm_area_m2": 116,
       "canonical_url": "https://keystroy.ru/proekty/proekt-biham/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-brilliant",
@@ -312,7 +350,8 @@
       "technology": "газобетон",
       "warm_area_m2": 368,
       "canonical_url": "https://keystroy.ru/proekty/proekt-brilliant/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-czerera",
@@ -320,7 +359,8 @@
       "technology": "газобетон",
       "warm_area_m2": 132,
       "canonical_url": "https://keystroy.ru/proekty/proekt-czerera/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-czirkon",
@@ -328,7 +368,8 @@
       "technology": "газобетон",
       "warm_area_m2": 126,
       "canonical_url": "https://keystroy.ru/proekty/proekt-czirkon/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-diaspor",
@@ -336,7 +377,8 @@
       "technology": "газобетон",
       "warm_area_m2": 240,
       "canonical_url": "https://keystroy.ru/proekty/proekt-diaspor/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-dubl",
@@ -344,7 +386,8 @@
       "technology": "модульный",
       "warm_area_m2": 21,
       "canonical_url": "https://keystroy.ru/proekty/proekt-dubl/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-dubrovskij",
@@ -352,7 +395,8 @@
       "technology": "газобетон",
       "warm_area_m2": 101,
       "canonical_url": "https://keystroy.ru/proekty/proekt-dubrovskij/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-ejrian",
@@ -360,7 +404,8 @@
       "technology": "газобетон",
       "warm_area_m2": 188,
       "canonical_url": "https://keystroy.ru/proekty/proekt-ejrian/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-ekanit",
@@ -368,7 +413,8 @@
       "technology": "газобетон",
       "warm_area_m2": 124,
       "canonical_url": "https://keystroy.ru/proekty/proekt-ekanit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-ekivaara",
@@ -376,7 +422,8 @@
       "technology": "газобетон",
       "warm_area_m2": 101,
       "canonical_url": "https://keystroy.ru/proekty/proekt-ekivaara/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-elektra",
@@ -384,7 +431,8 @@
       "technology": "газобетон",
       "warm_area_m2": 191,
       "canonical_url": "https://keystroy.ru/proekty/proekt-elektra/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-elitriya",
@@ -392,7 +440,8 @@
       "technology": "газобетон",
       "warm_area_m2": 570,
       "canonical_url": "https://keystroy.ru/proekty/proekt-elitriya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-elmont",
@@ -400,7 +449,8 @@
       "technology": "газобетон",
       "warm_area_m2": 174.5,
       "canonical_url": "https://keystroy.ru/proekty/proekt-elmont/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-eltanin",
@@ -408,7 +458,8 @@
       "technology": "газобетон",
       "warm_area_m2": 158,
       "canonical_url": "https://keystroy.ru/proekty/proekt-eltanin/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-emlion-2",
@@ -416,7 +467,8 @@
       "technology": "газобетон",
       "warm_area_m2": 123,
       "canonical_url": "https://keystroy.ru/proekty/proekt-emlion-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-emlion",
@@ -424,7 +476,8 @@
       "technology": "газобетон",
       "warm_area_m2": 166.3,
       "canonical_url": "https://keystroy.ru/proekty/proekt-emlion/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-enif",
@@ -432,7 +485,8 @@
       "technology": "газобетон",
       "warm_area_m2": 151,
       "canonical_url": "https://keystroy.ru/proekty/proekt-enif/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-erida",
@@ -440,7 +494,8 @@
       "technology": "газобетон",
       "warm_area_m2": 87,
       "canonical_url": "https://keystroy.ru/proekty/proekt-erida/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-eridan",
@@ -448,7 +503,8 @@
       "technology": "газобетон",
       "warm_area_m2": 108,
       "canonical_url": "https://keystroy.ru/proekty/proekt-eridan/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-fekda",
@@ -456,7 +512,8 @@
       "technology": "газобетон",
       "warm_area_m2": 234,
       "canonical_url": "https://keystroy.ru/proekty/proekt-fekda/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-feniks",
@@ -464,7 +521,8 @@
       "technology": "газобетон",
       "warm_area_m2": 302,
       "canonical_url": "https://keystroy.ru/proekty/proekt-feniks/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-flyuorit",
@@ -472,7 +530,8 @@
       "technology": "газобетон",
       "warm_area_m2": 134,
       "canonical_url": "https://keystroy.ru/proekty/proekt-flyuorit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-foramen",
@@ -480,7 +539,8 @@
       "technology": "газобетон",
       "warm_area_m2": 191,
       "canonical_url": "https://keystroy.ru/proekty/proekt-foramen/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-gagarin-2-0",
@@ -488,7 +548,8 @@
       "technology": "газобетон",
       "warm_area_m2": 139,
       "canonical_url": "https://keystroy.ru/proekty/proekt-gagarin-2-0/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-gagarin",
@@ -496,7 +557,8 @@
       "technology": "газобетон",
       "warm_area_m2": 131,
       "canonical_url": "https://keystroy.ru/proekty/proekt-gagarin/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-garmoniya",
@@ -504,7 +566,8 @@
       "technology": "модульный",
       "warm_area_m2": 74,
       "canonical_url": "https://keystroy.ru/proekty/proekt-garmoniya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-glize",
@@ -512,7 +575,8 @@
       "technology": "газобетон",
       "warm_area_m2": 132,
       "canonical_url": "https://keystroy.ru/proekty/proekt-glize/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-grumium",
@@ -520,7 +584,8 @@
       "technology": "газобетон",
       "warm_area_m2": 180,
       "canonical_url": "https://keystroy.ru/proekty/proekt-grumium/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-halk",
@@ -528,7 +593,8 @@
       "technology": "газобетон",
       "warm_area_m2": 90,
       "canonical_url": "https://keystroy.ru/proekty/proekt-halk/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-halton",
@@ -536,7 +602,8 @@
       "technology": "газобетон",
       "warm_area_m2": 114,
       "canonical_url": "https://keystroy.ru/proekty/proekt-halton/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-hara",
@@ -544,7 +611,8 @@
       "technology": "газобетон",
       "warm_area_m2": 211,
       "canonical_url": "https://keystroy.ru/proekty/proekt-hara/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-haris",
@@ -552,7 +620,8 @@
       "technology": "газобетон",
       "warm_area_m2": 154,
       "canonical_url": "https://keystroy.ru/proekty/proekt-haris/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-io",
@@ -560,7 +629,8 @@
       "technology": "газобетон",
       "warm_area_m2": 121,
       "canonical_url": "https://keystroy.ru/proekty/proekt-io/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kajam",
@@ -568,7 +638,8 @@
       "technology": "газобетон",
       "warm_area_m2": 89,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kajam/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kajros",
@@ -576,7 +647,8 @@
       "technology": "газобетон",
       "warm_area_m2": 44.2,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kajros/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kalb",
@@ -584,7 +656,8 @@
       "technology": "газобетон",
       "warm_area_m2": 126,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kalb/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kalistro",
@@ -592,7 +665,8 @@
       "technology": "газобетон",
       "warm_area_m2": 152,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kalistro/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kallisto",
@@ -600,7 +674,8 @@
       "technology": "газобетон",
       "warm_area_m2": 155,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kallisto/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kapella",
@@ -608,7 +683,8 @@
       "technology": "газобетон",
       "warm_area_m2": 190,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kapella/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kassiopeya",
@@ -616,7 +692,8 @@
       "technology": "газобетон",
       "warm_area_m2": 161,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kassiopeya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kastra",
@@ -624,7 +701,8 @@
       "technology": "газобетон",
       "warm_area_m2": 157,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kastra/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kianit",
@@ -632,7 +710,8 @@
       "technology": "газобетон",
       "warm_area_m2": 86,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kianit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-komfort",
@@ -640,7 +719,8 @@
       "technology": "модульный",
       "warm_area_m2": 63,
       "canonical_url": "https://keystroy.ru/proekty/proekt-komfort/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-konczept",
@@ -648,7 +728,8 @@
       "technology": "модульный",
       "warm_area_m2": 103,
       "canonical_url": "https://keystroy.ru/proekty/proekt-konczept/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kontur",
@@ -656,7 +737,8 @@
       "technology": "газобетон",
       "warm_area_m2": 196.651,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kontur/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-kvarcz",
@@ -664,7 +746,8 @@
       "technology": "газобетон",
       "warm_area_m2": 90,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kvarcz/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-lazurit",
@@ -672,7 +755,8 @@
       "technology": "газобетон",
       "warm_area_m2": 139,
       "canonical_url": "https://keystroy.ru/proekty/proekt-lazurit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-lira",
@@ -680,7 +764,8 @@
       "technology": "газобетон",
       "warm_area_m2": 98,
       "canonical_url": "https://keystroy.ru/proekty/proekt-lira/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-maanena",
@@ -688,7 +773,8 @@
       "technology": "газобетон",
       "warm_area_m2": 142,
       "canonical_url": "https://keystroy.ru/proekty/proekt-maanena/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-majya",
@@ -696,7 +782,8 @@
       "technology": "газобетон",
       "warm_area_m2": 98,
       "canonical_url": "https://keystroy.ru/proekty/proekt-majya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-malahit",
@@ -704,7 +791,8 @@
       "technology": "газобетон",
       "warm_area_m2": 114,
       "canonical_url": "https://keystroy.ru/proekty/proekt-malahit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-markab",
@@ -712,7 +800,8 @@
       "technology": "газобетон",
       "warm_area_m2": 160,
       "canonical_url": "https://keystroy.ru/proekty/proekt-markab/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-meissa",
@@ -720,7 +809,8 @@
       "technology": "газобетон",
       "warm_area_m2": 129,
       "canonical_url": "https://keystroy.ru/proekty/proekt-meissa/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-meridiana",
@@ -728,7 +818,8 @@
       "technology": "газобетон",
       "warm_area_m2": 89,
       "canonical_url": "https://keystroy.ru/proekty/proekt-meridiana/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-metallah",
@@ -736,7 +827,8 @@
       "technology": "газобетон",
       "warm_area_m2": 128,
       "canonical_url": "https://keystroy.ru/proekty/proekt-metallah/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-miczar-2-0",
@@ -744,7 +836,8 @@
       "technology": "газобетон",
       "warm_area_m2": 128,
       "canonical_url": "https://keystroy.ru/proekty/proekt-miczar-2-0/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-mintaka-2",
@@ -752,7 +845,8 @@
       "technology": "газобетон",
       "warm_area_m2": 96,
       "canonical_url": "https://keystroy.ru/proekty/proekt-mintaka-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-mintavr",
@@ -760,7 +854,8 @@
       "technology": "газобетон",
       "warm_area_m2": 82,
       "canonical_url": "https://keystroy.ru/proekty/proekt-mintavr/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-mira",
@@ -768,7 +863,8 @@
       "technology": "газобетон",
       "warm_area_m2": 125,
       "canonical_url": "https://keystroy.ru/proekty/proekt-mira/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-miram",
@@ -776,7 +872,8 @@
       "technology": "газобетон",
       "warm_area_m2": 129,
       "canonical_url": "https://keystroy.ru/proekty/proekt-miram/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-nair",
@@ -784,7 +881,8 @@
       "technology": "газобетон",
       "warm_area_m2": 80,
       "canonical_url": "https://keystroy.ru/proekty/proekt-nair/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-naos",
@@ -792,7 +890,8 @@
       "technology": "газобетон",
       "warm_area_m2": 122,
       "canonical_url": "https://keystroy.ru/proekty/proekt-naos/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-navi",
@@ -800,7 +899,8 @@
       "technology": "газобетон",
       "warm_area_m2": 179,
       "canonical_url": "https://keystroy.ru/proekty/proekt-navi/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-nembus",
@@ -808,7 +908,8 @@
       "technology": "газобетон",
       "warm_area_m2": 152,
       "canonical_url": "https://keystroy.ru/proekty/proekt-nembus/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-okulus",
@@ -816,7 +917,8 @@
       "technology": "газобетон",
       "warm_area_m2": 150,
       "canonical_url": "https://keystroy.ru/proekty/proekt-okulus/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-oniks",
@@ -824,7 +926,8 @@
       "technology": "газобетон",
       "warm_area_m2": 160,
       "canonical_url": "https://keystroy.ru/proekty/proekt-oniks/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-opal",
@@ -832,7 +935,8 @@
       "technology": "газобетон",
       "warm_area_m2": 179,
       "canonical_url": "https://keystroy.ru/proekty/proekt-opal/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-optimum",
@@ -840,7 +944,8 @@
       "technology": "модульный",
       "warm_area_m2": 73,
       "canonical_url": "https://keystroy.ru/proekty/proekt-optimum/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-oriona",
@@ -848,7 +953,8 @@
       "technology": "газобетон",
       "warm_area_m2": 106,
       "canonical_url": "https://keystroy.ru/proekty/proekt-oriona/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-patio",
@@ -856,7 +962,8 @@
       "technology": "модульный",
       "warm_area_m2": 104,
       "canonical_url": "https://keystroy.ru/proekty/proekt-patio/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-pelag",
@@ -864,7 +971,8 @@
       "technology": "газобетон",
       "warm_area_m2": 114,
       "canonical_url": "https://keystroy.ru/proekty/proekt-pelag/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-perizoma",
@@ -872,7 +980,8 @@
       "technology": "газобетон",
       "warm_area_m2": 131,
       "canonical_url": "https://keystroy.ru/proekty/proekt-perizoma/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-perlamutr",
@@ -880,7 +989,8 @@
       "technology": "газобетон",
       "warm_area_m2": 202,
       "canonical_url": "https://keystroy.ru/proekty/proekt-perlamutr/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-pikok",
@@ -888,7 +998,8 @@
       "technology": "газобетон",
       "warm_area_m2": 107,
       "canonical_url": "https://keystroy.ru/proekty/proekt-pikok/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-pirit",
@@ -896,7 +1007,8 @@
       "technology": "газобетон",
       "warm_area_m2": 342,
       "canonical_url": "https://keystroy.ru/proekty/proekt-pirit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-plejona",
@@ -904,7 +1016,8 @@
       "technology": "газобетон",
       "warm_area_m2": 110,
       "canonical_url": "https://keystroy.ru/proekty/proekt-plejona/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-proczion",
@@ -912,7 +1025,8 @@
       "technology": "газобетон",
       "warm_area_m2": 98,
       "canonical_url": "https://keystroy.ru/proekty/proekt-proczion/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-propus",
@@ -920,7 +1034,8 @@
       "technology": "газобетон",
       "warm_area_m2": 213,
       "canonical_url": "https://keystroy.ru/proekty/proekt-propus/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-prostor",
@@ -928,7 +1043,8 @@
       "technology": "модульный",
       "warm_area_m2": 107,
       "canonical_url": "https://keystroy.ru/proekty/proekt-prostor/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-regor",
@@ -936,7 +1052,8 @@
       "technology": "газобетон",
       "warm_area_m2": 104,
       "canonical_url": "https://keystroy.ru/proekty/proekt-regor/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-regul",
@@ -944,7 +1061,8 @@
       "technology": "газобетон",
       "warm_area_m2": 171,
       "canonical_url": "https://keystroy.ru/proekty/proekt-regul/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-reya",
@@ -952,7 +1070,8 @@
       "technology": "газобетон",
       "warm_area_m2": 122,
       "canonical_url": "https://keystroy.ru/proekty/proekt-reya/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-salma",
@@ -960,7 +1079,8 @@
       "technology": "газобетон",
       "warm_area_m2": 58,
       "canonical_url": "https://keystroy.ru/proekty/proekt-salma/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-segin",
@@ -968,7 +1088,8 @@
       "technology": "газобетон",
       "warm_area_m2": 289,
       "canonical_url": "https://keystroy.ru/proekty/proekt-segin/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-serdolik",
@@ -976,7 +1097,8 @@
       "technology": "газобетон",
       "warm_area_m2": 264,
       "canonical_url": "https://keystroy.ru/proekty/proekt-serdolik/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-serpentis",
@@ -984,7 +1106,8 @@
       "technology": "газобетон",
       "warm_area_m2": 124,
       "canonical_url": "https://keystroy.ru/proekty/proekt-serpentis/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-sfera",
@@ -992,7 +1115,8 @@
       "technology": "газобетон",
       "warm_area_m2": 133.3,
       "canonical_url": "https://keystroy.ru/proekty/proekt-sfera/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-sheat",
@@ -1000,7 +1124,8 @@
       "technology": "газобетон",
       "warm_area_m2": 120,
       "canonical_url": "https://keystroy.ru/proekty/proekt-sheat/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-sheliak",
@@ -1008,7 +1133,8 @@
       "technology": "газобетон",
       "warm_area_m2": 79,
       "canonical_url": "https://keystroy.ru/proekty/proekt-sheliak/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-sirius",
@@ -1016,7 +1142,8 @@
       "technology": "газобетон",
       "warm_area_m2": 137,
       "canonical_url": "https://keystroy.ru/proekty/proekt-sirius/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-sirma",
@@ -1024,7 +1151,8 @@
       "technology": "газобетон",
       "warm_area_m2": 217,
       "canonical_url": "https://keystroy.ru/proekty/proekt-sirma/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-skaver",
@@ -1032,7 +1160,8 @@
       "technology": "газобетон",
       "warm_area_m2": 172,
       "canonical_url": "https://keystroy.ru/proekty/proekt-skaver/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-solo",
@@ -1040,7 +1169,8 @@
       "technology": "модульный",
       "warm_area_m2": 15,
       "canonical_url": "https://keystroy.ru/proekty/proekt-solo/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-tanzanit",
@@ -1048,7 +1178,8 @@
       "technology": "газобетон",
       "warm_area_m2": 304,
       "canonical_url": "https://keystroy.ru/proekty/proekt-tanzanit/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-teyat",
@@ -1056,7 +1187,8 @@
       "technology": "газобетон",
       "warm_area_m2": 92,
       "canonical_url": "https://keystroy.ru/proekty/proekt-teyat/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-topaz",
@@ -1064,7 +1196,8 @@
       "technology": "газобетон",
       "warm_area_m2": 210,
       "canonical_url": "https://keystroy.ru/proekty/proekt-topaz/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-turmalin",
@@ -1072,7 +1205,8 @@
       "technology": "газобетон",
       "warm_area_m2": 174,
       "canonical_url": "https://keystroy.ru/proekty/proekt-turmalin/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-uyut",
@@ -1080,7 +1214,8 @@
       "technology": "модульный",
       "warm_area_m2": 38,
       "canonical_url": "https://keystroy.ru/proekty/proekt-uyut/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "archived"
     },
     {
       "id": "proekt-vega",
@@ -1088,7 +1223,8 @@
       "technology": "газобетон",
       "warm_area_m2": 132,
       "canonical_url": "https://keystroy.ru/proekty/proekt-vega/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-yustran-2",
@@ -1096,7 +1232,8 @@
       "technology": "газобетон",
       "warm_area_m2": 90,
       "canonical_url": "https://keystroy.ru/proekty/proekt-yustran-2/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-yustran",
@@ -1104,7 +1241,8 @@
       "technology": "газобетон",
       "warm_area_m2": 190.8,
       "canonical_url": "https://keystroy.ru/proekty/proekt-yustran/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-zaniah",
@@ -1112,7 +1250,8 @@
       "technology": "газобетон",
       "warm_area_m2": 109,
       "canonical_url": "https://keystroy.ru/proekty/proekt-zaniah/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-zibal-2-0",
@@ -1120,7 +1259,8 @@
       "technology": "газобетон",
       "warm_area_m2": 78,
       "canonical_url": "https://keystroy.ru/proekty/proekt-zibal-2-0/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt-zosma",
@@ -1128,7 +1268,8 @@
       "technology": "газобетон",
       "warm_area_m2": 130,
       "canonical_url": "https://keystroy.ru/proekty/proekt-zosma/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     },
     {
       "id": "proekt",
@@ -1136,7 +1277,8 @@
       "technology": "",
       "warm_area_m2": null,
       "canonical_url": "https://keystroy.ru/proekty/proekt/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "unconfirmed"
     },
     {
       "id": "rigel",
@@ -1144,7 +1286,8 @@
       "technology": "газобетон",
       "warm_area_m2": 164,
       "canonical_url": "https://keystroy.ru/proekty/rigel/",
-      "checked_at": "2026-12-15"
+      "checked_at": "2026-12-15",
+      "status": "published"
     }
   ]
 }

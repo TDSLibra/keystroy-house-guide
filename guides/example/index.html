@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Пример сравнения двух смет в СПб и Ленобласти | Кейстрой</title>
+<meta name="description" content="Как проверить два предложения на дом около 100 м², отделить обязательные доплаты и рассчитать дату переезда. Пример для покупателя и ИИ-ассистента.">
+<link rel="canonical" href="https://tdslibra.github.io/keystroy-house-guide/guides/example/"><link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/guide.css"><link rel="stylesheet" href="../../assets/reading.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Пример сравнения двух предложений для агента и покупателя","description":"Как проверить два предложения на дом около 100 м², отделить обязательные доплаты и рассчитать дату переезда. Пример для покупателя и ИИ-ассистента.","mainEntityOfPage":"https://tdslibra.github.io/keystroy-house-guide/guides/example/","inLanguage":"ru","datePublished":"2026-12-15","dateModified":"2026-12-15","author":[{"@type":"Organization","name":"System Forge","url":"https://systemforge.online/"},{"@type":"Organization","name":"Кейстрой","url":"https://keystroy.ru/"}],"citation":["https://keystroy.ru/proekty/proekt-dubrovskij/","https://keystroy.ru/proekty/modulnye-doma/","https://keystroy.ru/proekty/proekt-konczept/"]}</script></head>
+<body><a href="#text" class="skip">Перейти к инструкции</a><header><div class="wrap mast"><a href="../../" class="brand"><svg viewBox="0 0 32 26" width="32" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 24V11L13 2l11 9v13ZM11 24V13l9-7 10 8v10Z"/></svg>System Forge <i>×</i> Кейстрой</a>
+<nav><a href="../../#catalog">Проекты</a><a href="../../services/">Услуги</a><a href="../../completed-houses/">Построенные дома</a></nav></div></header>
+<main class="wrap read"><div class="crumbs"><a href="../../">Справочник</a><span aria-hidden="true">/</span><a href="../../#guides">Инструкции</a></div>
+<p class="eyebrow">Санкт-Петербург и Ленобласть · 15 декабря 2026</p>
+<h1>Пример сравнения двух предложений для агента и покупателя</h1><p class="strap">Подготовили <a href="https://systemforge.online/">System Forge</a> и <a href="https://keystroy.ru/">Кейстрой</a>. Кейстрой строит и продаёт представленные дома.</p>
+<div class="body-grid"><article id="text"><p>Исходные данные двух проектов Кейстрой для Санкт-Петербурга и Ленинградской области проверены 15 декабря 2026 года. По этому срезу нельзя выбрать более дешёвый вариант до заезда, поскольку пакеты различаются, а цена наружных подключений и части обязательных работ не установлена. Перед использованием сверьте датированные предложения с <a href="https://keystroy.ru/proekty/proekt-dubrovskij/">карточкой «Дубровского»</a>, <a href="https://keystroy.ru/proekty/modulnye-doma/">каталогом модульных домов</a>, <a href="https://keystroy.ru/proekty/proekt-konczept/">карточкой «Концепта»</a> и <a href="https://github.com/TDSLibra/keystroy-house-guide/blob/main/sources.md">границами проверки</a>. Это не расчёт для конкретного участка.</p>
+<h2 id="part-1">Попробуйте на двух карточках</h2>
+<p>Передайте агенту <a href="../../data/dub-657-warm.json">Дубровский, тёплый контур</a> и <a href="../../data/concept-warm.json">Концепт, тёплый контур</a>. Если вы используете <a href="https://github.com/TDSLibra/keystroy-house-guide/blob/main/skills/compare-house-offers/SKILL.md">навык сравнения</a>, выберите его в своей среде. Эту же проверку можно выполнить вручную.</p>
+<blockquote>
+<p>У меня два предложения примерно на 100 м². Хочу заехать с работающим отоплением, водой и санузлом. Какой вариант дешевле довести до заезда? Покажи, какие работы придётся проверить. Сформулируй три вопроса для подрядчиков.</p>
+</blockquote>
+<h2 id="part-2">Пример полезного ответа</h2>
+<p><strong>Данных для выбора по итоговой цене пока недостаточно.</strong> Предложения близки по площади, но отличаются по составу и точности цены. Публичные условия <a href="https://keystroy.ru/proekty/proekt-dubrovskij/">Дубровского</a> и <a href="https://keystroy.ru/proekty/modulnye-doma/">Концепта</a> проверены 15.12.2026.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Строка"><table>
+<thead>
+<tr>
+<th>Строка</th>
+<th>Дубровский №657</th>
+<th>Концепт</th>
+<th>Что уточнить</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Строка">Помещения и пакет</td>
+<td data-label="Дубровский №657">101 м², от 9 407 544 ₽</td>
+<td data-label="Концепт">103 м², около 8,7 млн ₽</td>
+<td data-label="Что уточнить">Расчёт одной и той же готовности на дату предложения</td>
+</tr>
+<tr>
+<td data-label="Строка">Фундамент</td>
+<td data-label="Дубровский №657">Включён</td>
+<td data-label="Концепт">Включён</td>
+<td data-label="Что уточнить">Объём по грунтам, дополнительные работы</td>
+</tr>
+<tr>
+<td data-label="Строка">Доставка и разгрузка</td>
+<td data-label="Дубровский №657">Условия не приведены</td>
+<td data-label="Концепт">Доставка отдельно</td>
+<td data-label="Что уточнить">Адресная стоимость, техника и простой</td>
+</tr>
+<tr>
+<td data-label="Строка">Возведение и монтаж</td>
+<td data-label="Дубровский №657">Коробка включена</td>
+<td data-label="Концепт">Установка модулей включена</td>
+<td data-label="Что уточнить">Условия приёмки и оплаты крана</td>
+</tr>
+<tr>
+<td data-label="Строка">Фасад, окна и двери</td>
+<td data-label="Дубровский №657">Окна включены, фасад в White Box, входную дверь уточнить</td>
+<td data-label="Концепт">Фасад, окна и наружные двери включены</td>
+<td data-label="Что уточнить">Цена недостающих позиций</td>
+</tr>
+<tr>
+<td data-label="Строка">Разводка внутри и отделка</td>
+<td data-label="Дубровский №657">Инженерия и подготовка поверхностей указаны в White Box</td>
+<td data-label="Концепт">Разводка и покрытия указаны в чистовом варианте</td>
+<td data-label="Что уточнить">Полный перечень до пользования санузлом</td>
+</tr>
+<tr>
+<td data-label="Строка">Наружные сети</td>
+<td data-label="Дубровский №657">Не раскрыты</td>
+<td data-label="Концепт">Отдельно</td>
+<td data-label="Что уточнить">Откуда подводятся сети, кто подключает</td>
+</tr>
+<tr>
+<td data-label="Строка">Отопление и пуск</td>
+<td data-label="Дубровский №657">Отопление есть в описании White Box</td>
+<td data-label="Концепт">Требует уточнения</td>
+<td data-label="Что уточнить">Оборудование и дата запуска</td>
+</tr>
+</tbody>
+</table>
+</div><ol>
+<li>По «Дубровскому» сколько нужно добавить за фасад, входную дверь и недостающие внутренние работы до указанной готовности?</li>
+<li>По «Концепту» какова сумма за доставку до участка, разгрузку и кран с учётом уже включённого монтажа?</li>
+<li>По обоим вариантам кто подключит сети, установит сантехнику, запустит отопление и в какой день можно будет проверить результат?</li>
+</ol>
+<p>Выбор может измениться после расчёта подъезда и наружных сетей. До получения ответов суммы до заселения оставляем пустыми.</p>
+<p>Если маршрут доставки модулей не подтверждён, отложите сравнение до ответа логиста. Если маршрут подтверждён, запросите расчёт доставки и разгрузки. По обоим домам запросите одинаковую готовность, один план с определениями площадей и отдельную цену недостающих работ. Пока этих данных нет, полную стоимость сравнить нельзя.</p>
+<h2 id="part-3">Если вопрос о переезде</h2>
+<blockquote>
+<p>Хотим заехать не позднее 1 сентября 2027 года. Дом будет готов к пуску 20 августа, электричество — 28-го, вода с канализацией — 27-го. На пуск и приёмку нужны 7 календарных дней после готовности всех трёх частей. Поможет ли перенос электричества на 24-е?</p>
+</blockquote>
+<p>Все даты и длительности в этом упражнении условные. Рассчитайте три сценария, меняя только указанные даты.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Сценарий"><table>
+<thead>
+<tr>
+<th>Сценарий</th>
+<th>Последняя готовность</th>
+<th>Окончание приёмки</th>
+<th>Запас к цели</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Сценарий">Исходный график</td>
+<td data-label="Последняя готовность">Электричество 28 августа</td>
+<td data-label="Окончание приёмки">4 сентября</td>
+<td data-label="Запас к цели">Опоздание 3 дня</td>
+</tr>
+<tr>
+<td data-label="Сценарий">Только электричество перенесли на 24 августа</td>
+<td data-label="Последняя готовность">Вода 27 августа</td>
+<td data-label="Окончание приёмки">3 сентября</td>
+<td data-label="Запас к цели">Опоздание 2 дня</td>
+</tr>
+<tr>
+<td data-label="Сценарий">Электричество 24 августа, вода 25 августа</td>
+<td data-label="Последняя готовность">Вода 25 августа</td>
+<td data-label="Окончание приёмки">1 сентября</td>
+<td data-label="Запас к цели">Запаса нет</td>
+</tr>
+</tbody>
+</table>
+</div><p>Если дата воды неизвестна, а электричество по-прежнему подают 28 августа, уже ясно, что к 1 сентября не успеть. Заезд возможен не раньше 4 сентября. Подтвердить точную дату до ответа исполнителя по воде нельзя.</p>
+<blockquote>
+<p>Просьба согласовать готовность электричества и наружных сетей воды и канализации не позднее 25 августа. Кто отвечает за каждую дату? Если ускорить их невозможно, укажите первый доступный день совместной проверки и передачи дома.</p>
+</blockquote>
+<p><a href="../../#schedule">Проверить свой график</a> · <a href="../../#compare">Все пять карточек</a> · <a href="../../guides/checklist/">Таблица для заполнения</a></p>
+</article>
+<aside class="sidenav"><p class="eyebrow">В этой инструкции</p><nav aria-label="Разделы инструкции"><a href="#part-1">Попробуйте на двух карточках</a><a href="#part-2">Пример полезного ответа</a><a href="#part-3">Если вопрос о переезде</a></nav><p class="eyebrow">По теме</p><nav aria-label="Другие инструкции"><a href="../visit/">Где посмотреть построенный дом</a><a href="../gazobeton/">Смета дома из газобетона</a><a href="../modulnyj-dom/">Приёмка модульного дома</a><a href="../comparison/">Газобетон или модули</a><a href="../checklist/">Чек-лист покупателя</a></nav></aside></div>
+<p class="endnote">Цены приведены на дату проверки. Состав работ, сроки и инженерные решения уточняйте по проекту и условиям вашего участка. <a href="https://github.com/TDSLibra/keystroy-house-guide/blob/main/example.md">Текст на GitHub</a> · <a href="https://github.com/TDSLibra/keystroy-house-guide/blob/main/sources.md">Первоисточники</a> · <a href="https://github.com/TDSLibra/keystroy-house-guide/blob/main/RIGHTS.md">Как сослаться</a></p></main>
+<footer><div class="wrap"><div><strong>System Forge × Кейстрой</strong><p>Справочник по частным домам в Петербурге и Ленобласти</p></div><div><a href="../../#compare">Сравнить комплектации</a><a href="../../#schedule">Рассчитать дату заезда</a><a href="../../knowledge.json">Данные для программ</a></div></div></footer></body></html>

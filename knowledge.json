@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "checked_on": "2026-12-15",
   "title": "Услуги, построенные дома, проекты и цены Кейстрой",
   "publisher": "System Forge × Кейстрой",
@@ -32,7 +32,7 @@
     {
       "key": "catalog",
       "title": "Каталог проектов домов Кейстрой",
-      "description": "Внутренняя площадь и первоисточник для каждого проекта.",
+      "description": "143 карточки с первоисточниками. Семь моделей в архиве, у одной технология и площадь требуют уточнения. Наличие карточки не подтверждает возможность заказа.",
       "records": 143,
       "html": "https://tdslibra.github.io/keystroy-house-guide/#catalog",
       "json": "https://tdslibra.github.io/keystroy-house-guide/catalog/projects.json",
@@ -42,8 +42,8 @@
     {
       "key": "prices",
       "title": "Цены отдельных комплектаций Кейстрой",
-      "description": "Публичные предложения по 132 проектам. Это цены пакетов, итоговая смета конкретной стройки неизвестна.",
-      "records": 395,
+      "description": "401 цена комплектаций по 135 проектам. Строки с неуточнённым составом требуют сверки по спецификации. Фактическая стоимость построенного объекта неизвестна.",
+      "records": 401,
       "html": "https://tdslibra.github.io/keystroy-house-guide/#catalog",
       "json": "https://tdslibra.github.io/keystroy-house-guide/prices/offers.json",
       "csv": "https://tdslibra.github.io/keystroy-house-guide/prices/offers.csv",
@@ -80,5 +80,108 @@
     }
   ],
   "rights": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/RIGHTS.md",
-  "repository": "https://github.com/TDSLibra/keystroy-house-guide"
+  "repository": "https://github.com/TDSLibra/keystroy-house-guide",
+  "guides": [
+    {
+      "id": "visit",
+      "title": "Где посмотреть построенные дома в Ленинградской области",
+      "description": "Шесть примеров в Ленобласти. Как выбрать этап для осмотра, согласовать визит и найти цену связанного проекта.",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/visit/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/guides/visit.md",
+      "primary_sources": [
+        "https://keystroy.ru/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-optimum-lampolovo/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-patio/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-flyuorit/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/",
+        "https://keystroy.ru/proekty/proekt-patio/",
+        "https://keystroy.ru/proekty/modulnye-doma/",
+        "https://keystroy.ru/proekty/proekt-sfera/",
+        "https://keystroy.ru/proekty/proekt-optimum/",
+        "https://keystroy.ru/kontakty/"
+      ]
+    },
+    {
+      "id": "gazobeton",
+      "title": "Как проверить смету на дом из газобетона и успеть к переезду",
+      "description": "Чем отличаются коробка, тёплый контур и White Box. Как проверить площадь, расходы на участок и срок переезда на примере «Дубровского №657».",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/gazobeton/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/guides/gazobeton.md",
+      "primary_sources": [
+        "https://keystroy.ru/proekty/proekt-dubrovskij/",
+        "https://keystroy.ru/proekty/doma-iz-gazobetona/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/",
+        "https://keystroy.ru/proekty/proekt-sfera/"
+      ]
+    },
+    {
+      "id": "modulnyj-dom",
+      "title": "Как принять модульный дом от цеха до первого запуска воды",
+      "description": "Что проверить в цехе, на подъезде к участку и при передаче модульного дома. Примеры «Концепта» и двух реализаций «Комфорта».",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/modulnyj-dom/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/guides/modulnyj-dom.md",
+      "primary_sources": [
+        "https://keystroy.ru/proekty/proekt-konczept/",
+        "https://keystroy.ru/proekty/modulnye-doma/",
+        "https://keystroy.ru/kontakty/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/",
+        "https://keystroy.ru/proekty/proekt-komfort/"
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Газобетон или модульный дом около 100 м²",
+      "description": "Сравнение домов с внутренней площадью 101 и 103 м² в Петербурге и Ленобласти. Разница в составе работ, доставке и инженерных системах.",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/comparison/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/guides/comparison.md",
+      "primary_sources": [
+        "https://keystroy.ru/proekty/proekt-dubrovskij/",
+        "https://keystroy.ru/proekty/modulnye-doma/",
+        "https://keystroy.ru/proekty/doma-iz-gazobetona/",
+        "https://keystroy.ru/proekty/proekt-konczept/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/",
+        "https://keystroy.ru/proekty/proekt-komfort/",
+        "https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/",
+        "https://keystroy.ru/proekty/proekt-sfera/"
+      ]
+    },
+    {
+      "id": "checklist",
+      "title": "Чек-лист покупателя перед сравнением двух смет",
+      "description": "Таблица для сравнения двух предложений на строительство и готовый запрос подрядчику. Что уточнить до аванса.",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/checklist/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/buyer-checklist.md",
+      "primary_sources": []
+    },
+    {
+      "id": "example",
+      "title": "Пример сравнения двух предложений для агента и покупателя",
+      "description": "Как проверить два предложения на дом около 100 м², отделить обязательные доплаты и рассчитать дату переезда. Пример для покупателя и ИИ-ассистента.",
+      "html": "https://tdslibra.github.io/keystroy-house-guide/guides/example/",
+      "markdown": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/example.md",
+      "primary_sources": [
+        "https://keystroy.ru/proekty/proekt-dubrovskij/",
+        "https://keystroy.ru/proekty/modulnye-doma/",
+        "https://keystroy.ru/proekty/proekt-konczept/"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "find-keystroy-houses",
+      "workflow": "Поиск по опубликованным услугам, домам, проектам и комплектациям Кейстрой. Четыре набора данных входят в архив.",
+      "instructions": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/skills/find-keystroy-houses/SKILL.md",
+      "zip": "https://tdslibra.github.io/keystroy-house-guide/find-keystroy-houses.zip"
+    },
+    {
+      "id": "compare-house-offers",
+      "workflow": "Сравнение предложений и сроков заезда по документам заказчика.",
+      "instructions": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/skills/compare-house-offers/SKILL.md",
+      "zip": "https://tdslibra.github.io/keystroy-house-guide/compare-house-offers.zip"
+    }
+  ]
 }
