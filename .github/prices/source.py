@@ -1,4 +1,5 @@
 """Read only price fields from the published catalog. Never commit the raw response."""
+import hashlib
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -18,6 +19,25 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def terms_digest(item, details):
+    """Exclude changing prices and unrelated marketing copy from the reviewed scope."""
+    gas = details["gasPackages"]
+    profile = {
+        "post": item["project_id"], "floors": item["floors"],
+        "areas": {key: (details["fields"].get(key) or {}).get("value")
+                  for key in ("area", "livingArea", "areaWithOutdoor")},
+        "packages": {row["name"]: row["period"] for row in details["packages"]},
+    }
+    if gas:
+        profile["roof"] = gas["model"]["roof"]
+        profile["work"] = {key: row["cards"] for key, row in gas["packages"].items()}
+    else:
+        # Manual projects have no separate work cards in this feed.
+        profile["description"] = details["description"]
+    data = json.dumps(profile, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(data.encode()).hexdigest()
+
+
 def validate(snapshot, offers, now):
     require(snapshot["catalog_schema_version"] == "keystroy.manager-source.v1"
             and snapshot["schema_version"] == "keystroy.project.v1"
@@ -32,6 +52,8 @@ def validate(snapshot, offers, now):
         expected[slug][package] = row
     require(len(expected) == 135 and len(offers) == 401 and "proekt" not in expected,
             "Unexpected local catalog coverage")
+    baseline = load_source(Path(__file__).with_name("reviewed-terms.json"))
+    require(set(baseline) == set(expected), "Review catalog coverage before publishing")
     values, ids = {}, set()
     for item in snapshot["items"]:
         slug = item["slug"]
@@ -70,6 +92,17 @@ def validate(snapshot, offers, now):
             amounts[labels[pack["name"]]] = amount
         ordered = [amounts[name] for name in labels.values()]
         require(ordered == sorted(set(ordered)) and base["amount"] == ordered[0], f"Price conflict {slug}")
+        if gas:
+            data = details["gasPackages"]
+            require(data and data["schema"] == "keystroy.manager-gas-packages.v1"
+                    and data["model"]["postId"] == item["post_id"]
+                    and data["model"]["area"] == item["area_m2"]
+                    and data["model"]["masterPrice"] == base["amount"], f"Missing gas model {slug}")
+            for name, package in (("box", BOX), ("warm", WARM), ("white", WHITE)):
+                block = data["packages"][name]
+                require(block["name"] == package and block["price"] == amounts[package],
+                        f"Price differs in the work specification {slug}")
+        require(terms_digest(item, details) == baseline[slug], f"Review package scope for {slug}")
         if slug == CONCEPT:
             amounts[WARM] = None
         require(set(amounts) == set(expected[slug]), f"Package mapping changed {slug}")

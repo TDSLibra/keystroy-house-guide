@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Offline, read-only lookup across the public KeyStroy house-guide JSON data."""
+"""Read-only lookup across the public KeyStroy house-guide JSON data."""
 
 import argparse
+import importlib.util
 import json
 import math
 import sys
@@ -28,7 +29,7 @@ def locate_data(explicit, script_path):
     return skill_dir / "data"
 
 
-def read_records(data_dir):
+def read_records(data_dir, fresh_prices=None):
     result = {}
     for kind, (relative, key) in FILES.items():
         path = data_dir / relative
@@ -40,6 +41,8 @@ def read_records(data_dir):
         except json.JSONDecodeError as exc:
             raise ValueError(f"Некорректный JSON: {path}: {exc}") from exc
         records = payload if key is None else payload.get(key, [])
+        if kind == "packages" and fresh_prices is not None:
+            records = fresh_prices
         if not isinstance(records, list):
             raise ValueError(f"Ожидался список записей {key or ''} в {path}")
         if kind == "services":
@@ -218,7 +221,7 @@ def render(kind, item, project, area, offers):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Офлайн-поиск по локальному JSON-каталогу домов, проектов, пакетов и услуг.")
+    parser = argparse.ArgumentParser(description="Поиск по каталогу домов, проектов, пакетов и услуг с обновлением цен.")
     parser.add_argument("--kind", choices=(*KINDS, "all"), default="all", help="тип данных; all ищет во всех наборах")
     parser.add_argument("--q", default="", help="слова в названии, регионе, технологии или описании")
     parser.add_argument("--technology", help="технология, например газобетон или модульный")
@@ -229,6 +232,7 @@ def main(argv=None):
     parser.add_argument("--price-max", type=float, help="максимальная цена опубликованного пакета, руб.")
     parser.add_argument("--limit", type=int, default=20, help="максимум результатов, 0 — без ограничения")
     parser.add_argument("--data-dir", help="путь к каталогу с четырьмя исходными подпапками JSON")
+    parser.add_argument("--offline", action="store_true", help="не запрашивать публичный источник цен")
     args = parser.parse_args(argv)
     for low, high in ((args.area_min, args.area_max), (args.price_min, args.price_max)):
         if any(x is not None and (not math.isfinite(x) or x < 0) for x in (low, high)):
@@ -241,7 +245,18 @@ def main(argv=None):
         parser.error("--limit должен быть неотрицательным")
     try:
         data_dir = locate_data(args.data_dir, Path(__file__))
-        records = read_records(data_dir)
+        fresh_prices = None
+        source_note = "Локальный каталог"
+        if args.kind in ("projects", "packages", "all") and not args.data_dir:
+            module_path = Path(__file__).resolve().with_name("current_prices.py")
+            if not module_path.is_file():
+                module_path = Path(__file__).resolve().parents[2] / "compare-house-offers" / "scripts" / "current_prices.py"
+            spec = importlib.util.spec_from_file_location("keystroy_current_prices", module_path)
+            module = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(module)
+            local_path = data_dir / "prices/offers.json"
+            fresh_prices, source_note = module.get_offers(local_path, offline=args.offline)
+        records = read_records(data_dir, fresh_prices)
         kinds = KINDS if args.kind == "all" else (args.kind,)
         found = candidates(records, kinds, args.q, args.technology, args.place,
                            args.area_min, args.area_max, args.price_min, args.price_max)
@@ -250,7 +265,7 @@ def main(argv=None):
         return 2
     total = len(found)
     shown = found if args.limit == 0 else found[:args.limit]
-    print(f"Кейстрой · СПб и Ленобласть · Найдено {total} · Показано {len(shown)} · Локальный срез без проверки онлайн.")
+    print(f"Кейстрой · СПб и Ленобласть · Найдено {total} · Показано {len(shown)} · {source_note}.")
     if not shown:
         print("Совпадений нет. Это не подтверждает отсутствие объекта или услуги вне текущего набора данных.")
     else:
