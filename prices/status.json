@@ -1,0 +1,12 @@
+{
+  "verified_on": "2026-12-25",
+  "projects": 135,
+  "numeric_prices": 400,
+  "individual": 1,
+  "sha256": {
+    "prices/offers.json": "503c605469c5edd1ee02cf717e09a3331cc3c2126a9551050054a8238d0821ad",
+    "prices/offers.csv": "fb450177dad5f4135bc1d29a509270e306d50736a1f4334411b5d1bfd4e17d87",
+    "find-keystroy-houses.zip": "6a6fa9b12d3fcc8eeb4831e1af4b52db2020153a84ac6c2e648afa37a781e96c",
+    "compare-house-offers.zip": "99eff54c34f6729fa29a5b95690e842d934a1ac6f1c120c9dbc1eab768938eb8"
+  }
+}
