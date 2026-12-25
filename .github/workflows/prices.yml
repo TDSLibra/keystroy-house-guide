@@ -67,3 +67,7 @@ jobs:
       - name: Сверить публичный прайс, справочник и ZIP
         if: steps.pages.outputs.requested == 'true'
         run: python3 -B .github/prices/pages.py
+      - name: Выпустить проверенные ZIP при изменении содержимого
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/prices/release.py
