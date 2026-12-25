@@ -1,0 +1,26 @@
+name: Сверка цен Кейстрой
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prices.yml', '.github/prices/**', 'skills/**']
+permissions:
+  contents: read
+concurrency:
+  group: keystroy-prices
+  cancel-in-progress: false
+jobs:
+  prices:
+    if: github.repository == 'TDSLibra/keystroy-house-guide' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Проверить выгрузку и состав пакетов
+        run: |
+          curl -fsS --proto '=https' --connect-timeout 12 --max-time 60 --max-filesize 16000000 \
+            --retry 2 --retry-delay 7 --retry-all-errors \
+            https://keystroy.ru/wp-json/keystroy/v1/manager-catalog -o "$RUNNER_TEMP/catalog.json"
+          python3 -B .github/prices/source.py "$RUNNER_TEMP/catalog.json"
