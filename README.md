@@ -4,7 +4,7 @@
 
 **[Открыть каталог и сравнить комплектации](https://tdslibra.github.io/keystroy-house-guide/)** · [Скачать прайс CSV](prices/offers.csv) · [Чек-лист покупателя](buyer-checklist.md)
 
-Справочник подготовили [System Forge](https://github.com/TDSLibra) и [Кейстрой](https://keystroy.ru/). Кейстрой строит и продаёт представленные дома. Все цены относятся к одному подрядчику. Сравнение помогает разобраться в предложении до подписания договора.
+Справочник подготовили [System Forge](https://github.com/TDSLibra) и [Кейстрой](https://keystroy.ru/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_site). Кейстрой строит и продаёт представленные дома. Все цены относятся к одному подрядчику. Сравнение помогает разобраться в предложении до подписания договора.
 
 ## Инструкции для конкретной задачи
 
@@ -19,7 +19,7 @@
 ## Услуги и построенные дома
 
 - [10 направлений работы Кейстрой](https://tdslibra.github.io/keystroy-house-guide/services/) от подбора участка до инженерных систем и отделки. У каждого вопроса есть первоисточник и границы предложения.
-- [74 карточки из портфолио](https://tdslibra.github.io/keystroy-house-guide/completed-houses/) с поиском по месту, проекту и этапу на фото. Сравните [«Сферу» в Низино](https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/) и [«Оптимум» в Ламполово](https://keystroy.ru/gotovye-proekty/dom-po-proektu-optimum-lampolovo/). Возможность посетить конкретный объект уточните у компании.
+- [74 карточки из портфолио](https://tdslibra.github.io/keystroy-house-guide/completed-houses/) с поиском по месту, проекту и этапу на фото. Сравните [«Сферу» в Низино](https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_built) и [«Оптимум» в Ламполово](https://keystroy.ru/gotovye-proekty/dom-po-proektu-optimum-lampolovo/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_built). Возможность посетить конкретный объект уточните у компании.
 - [Указатель данных для программ и агентов](knowledge.json) содержит прямые ссылки на JSON, CSV, исходные разделы и правила связи. Сначала откройте [нужную услугу](services/README.md) или [объект](completed-houses/README.md). Для 52 объектов карточка ведёт к проекту. Цена типового пакета не раскрывает затраты на уже построенный дом.
 
 ## Три проверки перед договором
@@ -32,10 +32,10 @@
 
 При запросе цен оба навыка загружают одну публичную таблицу. Поисковые слова, адрес участка и смета в запрос не попадают. Без соединения доступен срез из ZIP с датой. Для работы без запросов к сети добавьте `--offline` к команде поиска или проверки пакета. Версии, скачанные до появления автоматической сверки, нужно заменить один раз.
 
-- **Найти объект, услугу или ценовой пакет.** [Скачать поиск по Кейстрой с четырьмя наборами данных](https://tdslibra.github.io/keystroy-house-guide/find-keystroy-houses.zip) · [Инструкция и команды](skills/find-keystroy-houses/SKILL.md) · [Код поиска](skills/find-keystroy-houses/scripts/find_houses.py). Распакуйте архив и запустите из папки `find-keystroy-houses` команду `python3 scripts/find_houses.py --kind houses --q Оптимум`. Она покажет разные объекты в Ламполово и Аннолово. Срез работает без сети, проверяйте актуальность предложения у первоисточника.
+- **Найти объект, услугу или ценовой пакет.** [Скачать поиск по Кейстрой с четырьмя наборами данных](https://github.com/TDSLibra/keystroy-house-guide/releases/latest/download/find-keystroy-houses.zip) · [Инструкция и команды](skills/find-keystroy-houses/SKILL.md) · [Код поиска](skills/find-keystroy-houses/scripts/find_houses.py). Распакуйте архив и запустите из папки `find-keystroy-houses` команду `python3 scripts/find_houses.py --kind houses --q Оптимум`. Она покажет разные объекты в Ламполово и Аннолово. Срез работает без сети, проверяйте актуальность предложения у первоисточника.
 
 - **Без установки.** В [сравнении](https://tdslibra.github.io/keystroy-house-guide/#assistant) выберите два предложения и скопируйте запрос со ссылками на их первоисточники. Передайте его самостоятельно ассистенту с веб-поиском. Если у него нет доступа к сайту, приложите две соответствующие карточки из таблицы ниже.
-- **Сравнить сметы и сроки в среде с поддержкой Agent Skills.** [Скачайте папку навыка в ZIP](https://tdslibra.github.io/keystroy-house-guide/compare-house-offers.zip), просмотрите [инструкцию](skills/compare-house-offers/SKILL.md), [карту источников](skills/compare-house-offers/references/key-stroy.md) и [необязательный скрипт расчёта дат](skills/compare-house-offers/scripts/check_dates.py). Подключите папку compare-house-offers по правилам вашей среды и выберите навык для задачи. Для чтения и проверки вручную Python не нужен.
+- **Сравнить сметы и сроки в среде с поддержкой Agent Skills.** [Скачайте папку навыка в ZIP](https://github.com/TDSLibra/keystroy-house-guide/releases/latest/download/compare-house-offers.zip), просмотрите [инструкцию](skills/compare-house-offers/SKILL.md), [карту источников](skills/compare-house-offers/references/key-stroy.md) и [необязательный скрипт расчёта дат](skills/compare-house-offers/scripts/check_dates.py). Подключите папку compare-house-offers по правилам вашей среды и выберите навык для задачи. Для чтения и проверки вручную Python не нужен.
 - **Что получить.** [Пример ответа](example.md) показывает различия пакетов, неизвестные затраты, влияние переноса одной даты и готовые вопросы исполнителям. Навык применим к предложениям разных компаний.
 
 ## Что выбрать для своего участка
@@ -53,11 +53,11 @@
 
 | Проект и тёплая площадь | Комплектация и данные | Цена по источнику | Что важно проверить |
 |---|---|---:|---|
-| [Дубровский №657](https://keystroy.ru/proekty/proekt-dubrovskij/), 101 м² | [Коробка](data/dub-657-box.json) | от 7 150 699 ₽ | Окна появляются на следующем уровне |
+| [Дубровский №657](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project), 101 м² | [Коробка](data/dub-657-box.json) | от 7 150 699 ₽ | Окна появляются на следующем уровне |
 | Дубровский №657, 101 м² | [Тёплый контур](data/dub-657-warm.json) | от 9 407 544 ₽ | Уточнить входную дверь, фасад и доставку |
 | Дубровский №657, 101 м² | [White Box](data/dub-657-white.json) | от 15 142 728 ₽ | Штукатурка и стяжка ещё оставляют вопрос финишных покрытий |
-| [Концепт № 9](https://keystroy.ru/proekty/modulnye-doma/), 103 м² | [Тёплый контур](data/concept-warm.json) | Индивидуальный расчёт | Монтаж включён, доставка отдельно. Запросите расчёт для своего участка |
-| [Концепт № 9](https://keystroy.ru/proekty/proekt-konczept/), 103 м² | [С чистовой отделкой](data/concept-finish.json) | 12 989 000 ₽ | Отопление уточнить. Наружные подключения отдельно |
+| [Концепт № 9](https://keystroy.ru/proekty/modulnye-doma/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project), 103 м² | [Тёплый контур](data/concept-warm.json) | Индивидуальный расчёт | Монтаж включён, доставка отдельно. Запросите расчёт для своего участка |
+| [Концепт № 9](https://keystroy.ru/proekty/proekt-konczept/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project), 103 м² | [С чистовой отделкой](data/concept-finish.json) | 12 989 000 ₽ | Отопление уточнить. Наружные подключения отдельно |
 
 Кейс для самопроверки. У «Концепта» указаны и 103, и 131 м². Второе число включает крыльцо и террасу. У «Дубровского» внутренние помещения занимают 101 м², из них жилые — 68 м². Если сравнить 131 и 68, получится почти двукратная разница. При одинаковом определении площади разница всего 2 м².
 
@@ -65,8 +65,8 @@
 
 В каталоге совпали номера. При поиске сверяйте ссылку и название. Обе страницы проверены 25.12.2026.
 
-- [«Контур № 644»](https://keystroy.ru/proekty/proekt-kontur/) — газобетон, 196,651 м² тёплой площади. Коробка от 12 921 544 ₽, тёплый контур от 16 153 700 ₽, White Box от 26 855 644 ₽.
-- [«Проект № 644»](https://keystroy.ru/proekty/proekt/) — отдельная карточка. Указана общая площадь 196,5 м². Тёплая площадь и состав пакетов не подтверждены. Сумму без названия пакета в сравнение не включаем.
+- [«Контур № 644»](https://keystroy.ru/proekty/proekt-kontur/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) — газобетон, 196,651 м² тёплой площади. Коробка от 12 921 544 ₽, тёплый контур от 16 153 700 ₽, White Box от 26 855 644 ₽.
+- [«Проект № 644»](https://keystroy.ru/proekty/proekt/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) — отдельная карточка. Указана общая площадь 196,5 м². Тёплая площадь и состав пакетов не подтверждены. Сумму без названия пакета в сравнение не включаем.
 
 ## Как проверить цену модульного дома по модели
 
@@ -74,12 +74,18 @@
 
 | Карточка проекта | Площадь | Тёплый контур | С чистовой отделкой |
 |---|---:|---:|---:|
-| [Комфорт № 5](https://keystroy.ru/proekty/proekt-komfort/) | 63 м² | от 5 334 998 ₽ | 8 097 863 ₽ |
-| [Баланс № 7](https://keystroy.ru/proekty/proekt-balans/) | 62 м² | от 5 508 641 ₽ | 8 294 659 ₽ |
-| [Оптимум № 4](https://keystroy.ru/proekty/proekt-optimum/) | 73 м² | от 5 777 651 ₽ | 9 006 323 ₽ |
-| [Концепт № 9](https://keystroy.ru/proekty/proekt-konczept/) | 103 м² | [Индивидуальный расчёт](https://keystroy.ru/proekty/modulnye-doma/) | 12 989 000 ₽ |
+| [Комфорт № 5](https://keystroy.ru/proekty/proekt-komfort/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) | 63 м² | от 5 334 998 ₽ | 8 097 863 ₽ |
+| [Баланс № 7](https://keystroy.ru/proekty/proekt-balans/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) | 62 м² | от 5 508 641 ₽ | 8 294 659 ₽ |
+| [Оптимум № 4](https://keystroy.ru/proekty/proekt-optimum/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) | 73 м² | от 5 777 651 ₽ | 9 006 323 ₽ |
+| [Концепт № 9](https://keystroy.ru/proekty/proekt-konczept/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) | 103 м² | [Индивидуальный расчёт](https://keystroy.ru/proekty/modulnye-doma/?utm_source=keystroy_guide&utm_medium=referral&utm_campaign=house_guide&utm_content=readme_project) | 12 989 000 ₽ |
 
 У «Комфорта», «Баланса» и «Оптимума» отличаются названия отделки в таблице цен и в подробном описании. Запросите спецификацию для выбранного варианта, включая основание, перевозку, разгрузку, сборку, отделку, санузел, отопление и подключения. В [прайсе](prices/README.md) неуточнённые работы помечены `unknown`. Пакет типового проекта не раскрывает стоимость его реализации в портфолио.
+
+## Что учитывается при переходе
+
+Ссылки из этого описания и со страниц справочника на keystroy.ru передают метку раздела. Если вы отправите форму на сайте, Кейстрой сможет увидеть источник обращения. Метки не содержат имя, телефон, введённый запрос или смету. Прямые адреса источников без меток есть в открытых таблицах.
+
+GitHub ведёт отдельный счётчик выдач [каждого ZIP](https://github.com/TDSLibra/keystroy-house-guide/releases/latest). Повторная загрузка тоже учитывается. Внутри навыков нет счётчика установок и запусков.
 
 ## Как устроены данные
 

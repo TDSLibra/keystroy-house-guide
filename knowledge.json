@@ -175,13 +175,13 @@
       "id": "find-keystroy-houses",
       "workflow": "Поиск по опубликованным услугам, домам, проектам и комплектациям Кейстрой. Четыре набора данных входят в архив.",
       "instructions": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/skills/find-keystroy-houses/SKILL.md",
-      "zip": "https://tdslibra.github.io/keystroy-house-guide/find-keystroy-houses.zip"
+      "zip": "https://github.com/TDSLibra/keystroy-house-guide/releases/latest/download/find-keystroy-houses.zip"
     },
     {
       "id": "compare-house-offers",
       "workflow": "Сравнение предложений и сроков заезда по документам заказчика.",
       "instructions": "https://github.com/TDSLibra/keystroy-house-guide/blob/main/skills/compare-house-offers/SKILL.md",
-      "zip": "https://tdslibra.github.io/keystroy-house-guide/compare-house-offers.zip"
+      "zip": "https://github.com/TDSLibra/keystroy-house-guide/releases/latest/download/compare-house-offers.zip"
     }
   ],
   "prices_verified_on": "2026-12-25"

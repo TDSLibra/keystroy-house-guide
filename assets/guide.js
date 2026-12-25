@@ -48,7 +48,7 @@ function filter() {
     const link = row.querySelector('a');
     const number = link.textContent.match(/№\s*(\d+)/)?.[1];
     const byName = clean(link.textContent).includes(term);
-    const byId = link.getAttribute('href').endsWith('/' + term + '/');
+    const byId = new URL(link.href).pathname.endsWith('/' + term + '/');
     const show = (numberOnly ? number === term : byName || byId)
       && (!tech.value || row.dataset.tech === tech.value) && (!area.value || band === area.value);
     if (show) n++;
