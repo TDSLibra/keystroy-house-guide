@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-25",
   "projects": [
     {
       "id": "5407",
@@ -728,7 +728,7 @@
       "technology": "модульный",
       "warm_area_m2": 103,
       "canonical_url": "https://keystroy.ru/proekty/proekt-konczept/",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-25",
       "status": "published"
     },
     {
@@ -737,7 +737,7 @@
       "technology": "газобетон",
       "warm_area_m2": 196.651,
       "canonical_url": "https://keystroy.ru/proekty/proekt-kontur/",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-25",
       "status": "published"
     },
     {
@@ -1277,7 +1277,7 @@
       "technology": "",
       "warm_area_m2": null,
       "canonical_url": "https://keystroy.ru/proekty/proekt/",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-25",
       "status": "unconfirmed"
     },
     {

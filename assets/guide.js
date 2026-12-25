@@ -41,10 +41,15 @@ let expanded = false;
 function filter() {
   let n = 0;
   const term = clean(search.value);
+  const numberOnly = /^\d+$/.test(term);
   for (const row of projects) {
     const m = Number(row.dataset.area);
     const band = !m ? '' : m < 80 ? '1' : m <= 120 ? '2' : '3';
-    const show = clean(row.querySelector('a').textContent).includes(term)
+    const link = row.querySelector('a');
+    const number = link.textContent.match(/№\s*(\d+)/)?.[1];
+    const byName = clean(link.textContent).includes(term);
+    const byId = link.getAttribute('href').endsWith('/' + term + '/');
+    const show = (numberOnly ? number === term : byName || byId)
       && (!tech.value || row.dataset.tech === tech.value) && (!area.value || band === area.value);
     if (show) n++;
     row.hidden = !show || (!expanded && n > 10);
@@ -91,19 +96,20 @@ function updateQuestion() {
     const item = option.dataset;
     const name = item.name + ', ' + option.text.split(' · ')[0];
     const primary = item.url;
-    const extras = item.name === 'Концепт'
+    const extras = option.value.startsWith('concept-')
       ? ['https://keystroy.ru/proekty/proekt-konczept/', 'https://keystroy.ru/proekty/modulnye-doma/']
       : ['https://keystroy.ru/proekty/doma-iz-gazobetona/'];
     return (i ? 'Б. ' : 'А. ') + name + ', ' + item.area + ' м² внутри, ' + item.price
       + '\n' + [primary, ...extras.filter(x => x !== primary)].join('\n')
-      + '\nКарточка от 15.12.2026 — https://tdslibra.github.io/keystroy-house-guide/data/' + option.value + '.json';
+      + '\nДата проверки — ' + item.date
+      + (location.hostname === 'tdslibra.github.io' ? ' · ' + new URL('data/' + option.value + '.json', location.href).href : '');
   });
   const same = choices[0].value === choices[1].value;
   const ask = same ? 'Разбери предложение' : 'Сравни два предложения';
   one('#question').value = [
     ask + ' Кейстрой в Петербурге и Ленобласти. Мне нужен дом с отделкой, работающим отоплением, водой, санузлом и электричеством.',
     ...(same ? [offers[0]] : offers),
-    'Открой первоисточники и укажи дату проверки. Если не можешь открыть, прямо скажи об этом. Данные выше взяты из справочника System Forge × Кейстрой. Сохрани оговорки «от» и «около», отдели помещения от террас.',
+    'Открой первоисточники и укажи дату проверки. Если не можешь открыть, прямо скажи об этом. Данные выше взяты из справочника System Forge × Кейстрой. Сохрани оговорку «от», отдели помещения от террас. При индивидуальном расчёте сравни только состав работ. Не подставляй цену другого пакета и не вычисляй разницу.',
     'Покажи, что входит в цену, за что доплачивать и какие строки пока без суммы. Отдельно проверь основание, доставку, кран и монтаж, входную дверь, отделку, внутренние сети, наружные подключения и пуск. Приведи ссылки рядом с выводами. Не считай неизвестные работы бесплатными.',
     'Что мешает подтвердить итоговую цену и день заезда? Составь короткий запрос исполнителю, чтобы получить недостающие суммы и даты.'
   ].join('\n\n');

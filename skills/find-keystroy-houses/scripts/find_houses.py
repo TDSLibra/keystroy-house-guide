@@ -61,7 +61,7 @@ def text(value):
 
 
 def normal(value):
-    return text(value).casefold().replace("ё", "е")
+    return text(value).casefold().replace("ё", "е").replace("№", "№ ").replace("№  ", "№ ")
 
 
 def matches(record, query, technology, place):
@@ -110,14 +110,33 @@ def link_project_data(records):
 def candidates(records, kinds, query, technology, place, area_min, area_max, price_min, price_max):
     projects_by_url, offers_by_url = link_project_data(records)
     found = []
+    # Project numbers may repeat, including across technologies. A number must
+    # never match an incidental digit sequence in a price, date or URL.
+    term = normal(query).strip()
+    number = term.lstrip("№").strip()
+    by_id = {url for url, card in projects_by_url.items() if term and normal(card.get("id")) == term}
+    by_number = number.isdecimal() and not by_id
+    by_name = {url for url, card in projects_by_url.items()
+               if term and normal(card.get("name")).partition("№")[0].strip() == term}
     for kind in kinds:
         for item in records[kind]:
-            project = None
             url = item.get("project_url") if kind == "houses" else item.get("canonical_url")
             if kind == "packages":
                 url = item.get("project_source")
-            if url:
-                project = projects_by_url.get(url)
+            project = projects_by_url.get(url)
+            search_term = query
+            if by_id:
+                if url not in by_id:
+                    continue
+                search_term = ""
+            elif by_number:
+                if not project or normal(project.get("name")).partition("№")[2].strip() != number:
+                    continue
+                search_term = ""
+            elif by_name and kind in ("projects", "packages"):
+                if url not in by_name:
+                    continue
+                search_term = ""
 
             # Area belongs to the project and is joined only by the canonical URL.
             area = (
@@ -128,14 +147,14 @@ def candidates(records, kinds, query, technology, place, area_min, area_max, pri
             if (area_min is not None or area_max is not None) and not in_range(area, area_min, area_max):
                 continue
             # Price filters apply only to a published package, never to a house or project.
-            package_price = item.get("price_rub") if kind == "packages" else None
+            package_price = item.get("price_rub") if kind == "packages" and item.get("price_type") != "unconfirmed" else None
             if (price_min is not None or price_max is not None) and not in_range(package_price, price_min, price_max):
                 continue
 
             search_record = dict(item)
             if project:
                 search_record["project_name"] = project.get("name")
-            if not matches(search_record, query, technology, place):
+            if not matches(search_record, search_term, technology, place):
                 continue
             found.append((kind, item, project, area, offers_by_url.get(url, [])))
     return found
@@ -146,6 +165,9 @@ def show_value(value):
 
 
 def price_label(row):
+    if (row.get("price_type") == "unconfirmed" and row.get("id") == "proekt-konczept"
+            and normal(row.get("package")) == "теплый контур"):
+        return "индивидуальный расчёт"
     kind = {"from": "от ", "approx": "около ", "listed": ""}.get(row.get("price_type"))
     if kind is None or not row.get("price_rub"):
         return "не указана"
@@ -176,7 +198,9 @@ def render(kind, item, project, area, offers):
             details.append("состав и исключения смотрите в результатах --kind packages")
     elif kind == "packages":
         title = item.get("project")
-        details = ["тип=опубликованный пакет", f"комплектация={show_value(item.get('package'))}",
+        unconfirmed = item.get("price_type") == "unconfirmed" or item.get("price_rub") is None
+        details = ["тип=пакет с неподтверждённой ценой" if unconfirmed else "тип=опубликованный пакет",
+                   f"комплектация={show_value(item.get('package'))}",
                    f"технология={show_value(item.get('technology'))}", f"регион={show_value(item.get('market'))}",
                    f"площадь, м²={show_value(item.get('inside_m2'))} ({show_value(item.get('inside_definition'))})",
                    f"цена={price_label(item)}", f"состав={show_value(item.get('included_details'))}",

@@ -69,8 +69,8 @@ h1{font-size:clamp(50px,13.4vw,68px)}.intro,.lead{font-size:17px;margin-top:17px
 section.wrap{padding:44px 0 48px}.choices{grid-template-columns:1fr;margin-top:20px}.choice{padding:15px}.choice p,.fine{font-size:14px}.offerbody{margin-top:15px}.offerbody a{font-size:14px}
 .toolbar{font-size:14px;flex-wrap:wrap;margin:21px 0 12px}
 th,td{padding:11px 5px;font-size:13px;overflow-wrap:anywhere;hyphens:auto}.matrix th:first-child{width:35%}.matrix td{vertical-align:middle}
-.filters{gap:12px;grid-template-columns:1fr}.filters button{justify-self:start;height:40px}.list{table-layout:fixed}.list th:first-child{width:33%}.list th:nth-child(2){width:17%}.list td div{font-size:13px;gap:0;display:block;margin-bottom:6px}
-.list td span,.list td b{display:block;white-space:normal}.list small{font-size:12px}.list td div:last-child{margin-bottom:0}
+.filters{gap:12px;grid-template-columns:1fr}.filters button{justify-self:start;height:40px}.list{table-layout:fixed}.list th:first-child{width:33%}.list th:nth-child(2){width:5.1em}.list td:nth-child(2){white-space:nowrap}.list th,.list td{hyphens:manual}.list td div{font-size:13px;gap:0;display:block;margin-bottom:6px}
+.list td span,.list td b{display:block;white-space:normal}.list td div b{white-space:nowrap}.list td div b:has(a){white-space:normal}.list small{font-size:12px}.list td div:last-child{margin-bottom:0}
 summary{gap:12px;padding:19px 0;line-height:1.34}article h3{font-size:26px}article td,article th{padding:9px 5px}article table{min-width:460px}
 footer .wrap>div+div{margin-top:25px}
 }
