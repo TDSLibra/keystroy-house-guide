@@ -2,13 +2,13 @@
 
 Цены сверены 25.12.2026.
 
-[System Forge](https://github.com/TDSLibra) × [Кейстрой](https://keystroy.ru/) · Санкт-Петербург и Ленинградская область · Обновлено 25 декабря 2026 года
+[System Forge](https://github.com/TDSLibra) × [Кейстрой](https://keystroy.ru/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_site) · Санкт-Петербург и Ленинградская область · Обновлено 25 декабря 2026 года
 
 Для узкого участка начните с маршрута доставки. Для заезда к определённой дате — с графика подключения сетей. По опубликованным ценам нельзя подтвердить, какой из двух домов дешевле довести до заезда, пока не выровнены границы пакетов, доставка и наружные сети. Сравним проекты Кейстрой близкой внутренней площади по открытым данным ([источники и ограничения](../sources.md)). Зафиксируйте одну версию плана и одинаковое состояние при передаче. Если важна дата, отдельно подтвердите сроки подключений.
 
 ## Что именно предлагают на этапе тёплого контура
 
-| Условие | [Дубровский №657](https://keystroy.ru/proekty/proekt-dubrovskij/) | [Концепт](https://keystroy.ru/proekty/modulnye-doma/) |
+| Условие | [Дубровский №657](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) | [Концепт](https://keystroy.ru/proekty/modulnye-doma/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) |
 |---|---|---|
 | Технология | Стены и перегородки из газобетона | Каркасные модули заводской сборки |
 | Площадь внутри | 101 м², из них 68 м² жилых | 103 м² внутренних помещений |
@@ -21,7 +21,7 @@
 | Сети и покрытия внутри | Инженерия, штукатурка и стяжка перечислены в White Box | Разводка и финишные покрытия перечислены в чистовом варианте |
 | Подключения снаружи | Условия не раскрыты в перечне | Рассчитывают отдельно |
 
-Для «Дубровского» 101 м² означает внутреннюю тёплую площадь, а 126 м² включает террасы и балконы. Для «Концепта» внутри 103 м², а 131 м² включает крыльцо и террасу. Эти площади и составы взяты из [карточки «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/), [каталога газобетонных домов](https://keystroy.ru/proekty/doma-iz-gazobetona/), [карточки «Концепта»](https://keystroy.ru/proekty/proekt-konczept/) и [каталога модульных домов](https://keystroy.ru/proekty/modulnye-doma/). Состав работ у «Дубровского» проверен 15.12.2026, у «Концепта» — 25.12.2026.
+Для «Дубровского» 101 м² означает внутреннюю тёплую площадь, а 126 м² включает террасы и балконы. Для «Концепта» внутри 103 м², а 131 м² включает крыльцо и террасу. Эти площади и составы взяты из [карточки «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project), [каталога газобетонных домов](https://keystroy.ru/proekty/doma-iz-gazobetona/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project), [карточки «Концепта»](https://keystroy.ru/proekty/proekt-konczept/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) и [каталога модульных домов](https://keystroy.ru/proekty/modulnye-doma/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project). Состав работ у «Дубровского» проверен 15.12.2026, у «Концепта» — 25.12.2026.
 
 Тёплый контур «Дубровского» предлагается от 9 407 544 ₽. По «Концепту № 9» запросите индивидуальный расчёт тёплого контура. Сумма 12 989 000 ₽ относится только к варианту с чистовой отделкой. До получения расчёта для тех же работ сравнивайте состав пакетов без разницы в цене.
 
@@ -36,7 +36,7 @@
 | Отвод стоков | Есть трубы в доме, нет участка от выпуска до приёмника | Кто отвечает за наружную часть и когда проверит её вместе с внутренней? |
 | Тепло | Упомянуто оборудование, отсутствуют условия запуска | Какая система предусмотрена проектом, кто её монтирует и демонстрирует работу? |
 
-В [чистовой комплектации «Концепта»](https://keystroy.ru/proekty/proekt-konczept/) назван накопительный водонагреватель. Наличие горячей воды в кране и отопление помещения — разные задачи. В [White Box «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/) перечислены внутренние системы, но по одному этому перечню нельзя подтвердить точку присоединения наружной канализации.
+В [чистовой комплектации «Концепта»](https://keystroy.ru/proekty/proekt-konczept/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) назван накопительный водонагреватель. Наличие горячей воды в кране и отопление помещения — разные задачи. В [White Box «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) перечислены внутренние системы, но по одному этому перечню нельзя подтвердить точку присоединения наружной канализации.
 
 **Результат проверки** — напротив каждой работы стоят исполнитель, цена или отметка «включено», дата готовности и способ приёмки. Если в двух сметах указана одна и та же граница подключения, попросите исполнителей вместе показать её на плане. Так можно обнаружить и пропуск, и двойную оплату.
 
@@ -48,7 +48,7 @@
 
 **Планировка ещё меняется.** Дайте обоим подрядчикам один план с последними изменениями. Для модулей уточните, когда нужно окончательно согласовать проёмы, стыки и разводку. Для газобетона проверьте, как меняются проект, основание, смета и дата начала работ. Повторно сравните предложения той же версии.
 
-Портфолио Кейстрой даёт два полезных примера фактической стадии для модулей. В [КП Левада](https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/) карточка «Комфорта» указывает «Дом установлен, фасад облицован», а в [КП Северная Долина](https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/) — «Интерьер с мебелью». [Карточка проекта «Комфорт»](https://keystroy.ru/proekty/proekt-komfort/) относится к модели. Для газобетона у [«Сферы» в Низино](https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/) отмечено «Наружная отделка выполнена», тогда как [страница проекта «Сфера»](https://keystroy.ru/proekty/proekt-sfera/) описывает модель и комплектации. Эти стадии помогут задать вопросы о составе работ. Они не устанавливают цену, срок или готовность инженерии на вашем участке ([реестр объектов](../completed-houses/houses.json), проверено 15.12.2026).
+Портфолио Кейстрой даёт два полезных примера фактической стадии для модулей. В [КП Левада](https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_built) карточка «Комфорта» указывает «Дом установлен, фасад облицован», а в [КП Северная Долина](https://keystroy.ru/gotovye-proekty/dom-po-proektu-komfort-2/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_built) — «Интерьер с мебелью». [Карточка проекта «Комфорт»](https://keystroy.ru/proekty/proekt-komfort/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) относится к модели. Для газобетона у [«Сферы» в Низино](https://keystroy.ru/gotovye-proekty/dom-po-proektu-sfera-nizino/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_built) отмечено «Наружная отделка выполнена», тогда как [страница проекта «Сфера»](https://keystroy.ru/proekty/proekt-sfera/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=comparison_project) описывает модель и комплектации. Эти стадии помогут задать вопросы о составе работ. Они не устанавливают цену, срок или готовность инженерии на вашем участке ([реестр объектов](../completed-houses/houses.json), проверено 15.12.2026).
 
 **Нужен заезд к учебному году.** Начните с дня, когда должны работать санузел, отопление и кухня. Пройдите по графику назад до подключения, отделки, готовности контура и основания. [Проверьте даты на календаре](https://tdslibra.github.io/keystroy-house-guide/#schedule). Перенесите в нём только готовность дома на неделю раньше. Если день заезда остался прежним, выясните, какая из наружных сетей его удерживает.
 

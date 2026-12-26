@@ -33,7 +33,7 @@
       url.pathname.startsWith('/proekty/') ? 'project' :
       url.pathname.startsWith('/gotovye-proekty/') ? 'built' :
       url.pathname.startsWith('/uslugi/') ? 'service' : 'site';
-    url.searchParams.set('utm_source','keystroy_guide');
+    url.searchParams.set('utm_source','github_pages');
     url.searchParams.set('utm_medium','referral');
     url.searchParams.set('utm_campaign','house_guide');
     url.searchParams.set('utm_content', section + '_' + kind);

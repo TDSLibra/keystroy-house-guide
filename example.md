@@ -2,7 +2,7 @@
 
 Цены сверены 25.12.2026.
 
-Рассмотрим два проекта Кейстрой для Петербурга и Ленинградской области. Состав работ у «Дубровского» проверен 15.12.2026, у «Концепта» — 25.12.2026. По этому срезу нельзя выбрать более дешёвый вариант до заезда, поскольку пакеты различаются, а цена наружных подключений и части обязательных работ не установлена. Перед использованием сверьте датированные предложения с [карточкой «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/), [каталогом модульных домов](https://keystroy.ru/proekty/modulnye-doma/), [карточкой «Концепта»](https://keystroy.ru/proekty/proekt-konczept/) и [границами проверки](sources.md). Это не расчёт для конкретного участка.
+Рассмотрим два проекта Кейстрой для Петербурга и Ленинградской области. Состав работ у «Дубровского» проверен 15.12.2026, у «Концепта» — 25.12.2026. По этому срезу нельзя выбрать более дешёвый вариант до заезда, поскольку пакеты различаются, а цена наружных подключений и части обязательных работ не установлена. Перед использованием сверьте датированные предложения с [карточкой «Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project), [каталогом модульных домов](https://keystroy.ru/proekty/modulnye-doma/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project), [карточкой «Концепта»](https://keystroy.ru/proekty/proekt-konczept/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project) и [границами проверки](sources.md). Это не расчёт для конкретного участка.
 
 ## Попробуйте на двух карточках
 
@@ -12,7 +12,7 @@
 
 ## Пример полезного ответа
 
-**Для сравнения нужна цена тёплого контура «Концепта».** У [«Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/) есть нижняя граница. По [«Концепту № 9»](https://keystroy.ru/proekty/modulnye-doma/) Кейстрой делает индивидуальный расчёт. Нельзя брать вместо него 12 989 000 ₽ за [дом с чистовой отделкой](https://keystroy.ru/proekty/proekt-konczept/) или считать разницу между этими пакетами экономией.
+**Для сравнения нужна цена тёплого контура «Концепта».** У [«Дубровского»](https://keystroy.ru/proekty/proekt-dubrovskij/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project) есть нижняя граница. По [«Концепту № 9»](https://keystroy.ru/proekty/modulnye-doma/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project) Кейстрой делает индивидуальный расчёт. Нельзя брать вместо него 12 989 000 ₽ за [дом с чистовой отделкой](https://keystroy.ru/proekty/proekt-konczept/?utm_source=github&utm_medium=referral&utm_campaign=house_guide&utm_content=example_project) или считать разницу между этими пакетами экономией.
 
 | Строка | Дубровский №657 | Концепт | Что уточнить |
 |---|---|---|---|
