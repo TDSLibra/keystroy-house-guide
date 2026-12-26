@@ -45,8 +45,8 @@
     if (e.target.matches('#offer0,#offer1')) goal('guide_compare');
   });
 
-  // Enable only after verifying ownership of a dedicated Pages counter.
-  const counterId = null;
+  // Dedicated to this Pages project. Never send these hits to the company site counter.
+  const counterId = 115845207;
   if (!Number.isSafeInteger(counterId) || counterId < 1 || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
   const key = 'ks-house-guide:analytics:v1';
   const storage = {
@@ -55,7 +55,9 @@
   };
   let enabled = false;
   function enable() {
-    if (enabled || location.search || (location.hash && !document.getElementById(location.hash.slice(1)))) return;
+    // Only the two official diagnostics flags may bypass the query-string guard.
+    if (enabled || (location.search && !/^\?_ym_debug=[12]$/.test(location.search)) ||
+        (location.hash && !document.getElementById(location.hash.slice(1)))) return;
     enabled = true;
     const ym = window.ym = window.ym || function () {(ym.a = ym.a || []).push(arguments);};
     ym.l = Date.now();
@@ -74,14 +76,15 @@
   const panel = document.createElement('aside');
   panel.className = 'wrap analytics-choice';
   panel.setAttribute('aria-label','Статистика справочника');
-  panel.innerHTML = '<p>Разрешить Яндекс Метрике использовать cookies и учитывать просмотры, сравнения и клики по ссылкам? Запись экрана выключена. <a href="https://yandex.ru/legal/confidential/ru/" rel="noreferrer">Как Яндекс использует данные</a></p>' +
+  panel.innerHTML = '<p>Разрешить Яндекс Метрике использовать cookie для статистики просмотров, сравнений и переходов? Вебвизор выключен. <a href="https://yandex.ru/legal/confidential/ru/" rel="noreferrer">Как Яндекс использует данные</a></p>' +
     '<button type="button">Разрешить</button> <button type="button">Без аналитики</button>';
   const settings = document.createElement('button');
   settings.type = 'button';
+  settings.className = 'analytics-settings';
   settings.textContent = 'Настройки статистики';
   const show = () => {document.querySelector('header').after(panel); settings.hidden = true;};
   settings.onclick = () => {show(); panel.scrollIntoView({block:'center'}); panel.querySelector('button').focus();};
-  document.querySelector('footer .wrap, footer').append(settings);
+  (document.querySelector('footer .wrap > div:last-child') || document.querySelector('footer')).append(settings);
   panel.querySelectorAll('button').forEach((btn, i) => {
     btn.onclick = () => {
       storage.save(i === 0 ? 'yes' : 'no');
@@ -90,6 +93,12 @@
       if (i === 0) enable();
       else if (enabled) {goal = () => {}; location.reload();}
     };
+  });
+  window.addEventListener('storage', e => {
+    if (enabled && (e.key === key || e.key === null) && e.newValue !== 'yes') {
+      goal = () => {};
+      location.reload();
+    }
   });
   const choice = storage.read();
   if (choice === 'yes') enable();

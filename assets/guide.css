@@ -109,3 +109,11 @@ header,.hero,.note,footer,section.wrap:not(#guides),#guides>p,#guides>h2,details
 #guides td[data-label]::before{display:block;content:attr(data-label);font-size:13px;font-weight:600;color:var(--soft);margin-bottom:4px}
 #guides td[data-label]:first-child{font-weight:650}
 }
+.analytics-choice{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.45}
+.analytics-choice p{margin:0 auto 0 0;max-width:740px}
+.analytics-choice button{flex:none;padding:10px 15px;min-height:44px;background:var(--mist);color:var(--ink);border:1px solid var(--rule);font-weight:550}
+.analytics-choice button:hover{border-color:var(--pine)}
+footer .analytics-settings{justify-self:start;margin:0;padding:0;text-align:left;background:none;color:white;text-decoration:underline;text-underline-offset:4px}
+footer .analytics-settings:hover{color:#f0cea5}
+@media(max-width:850px){.analytics-choice{flex-wrap:wrap;gap:10px}.analytics-choice p{width:100%;max-width:none}.analytics-choice button{padding:9px 11px}}
+@media print{.analytics-choice,.analytics-settings{display:none!important}}
