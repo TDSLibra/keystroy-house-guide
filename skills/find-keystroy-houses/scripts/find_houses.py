@@ -195,10 +195,19 @@ def render(kind, item, project, area, offers):
                    f"дата={show_value(item.get('checked_at'))}", f"проект={show_value(item.get('canonical_url'))}"]
         for row in related:
             details.append(f"{row['package']} — {price_label(row)} · {row['checked_at']} · {row['price_source']}")
+        # Only summarize terms shared by all packages of this exact project.
+        if related and all(r.get("technology") == "модульный" and
+                           r.get("foundation") == r.get("assembly") == "included" and
+                           r.get("delivery") == r.get("external_networks") == "extra"
+                           for r in related):
+            details.append("Фундамент и монтаж модулей входят в цену каждого пакета. "
+                           "Доставка и наружные сети рассчитываются отдельно.")
+            if all("подготовка площадки" in normal(r.get("limitations")) for r in related):
+                details.append("Подготовка площадки рассчитывается отдельно.")
         if not related:
             details.append("пакеты с подтверждённой ценой в реестре отсутствуют")
         else:
-            details.append("состав и исключения смотрите в результатах --kind packages")
+            details.append("подробный состав и исключения смотрите в результатах --kind packages")
     elif kind == "packages":
         title = item.get("project")
         unconfirmed = item.get("price_type") == "unconfirmed" or item.get("price_rub") is None

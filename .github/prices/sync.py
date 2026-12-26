@@ -10,7 +10,7 @@ import zipfile
 from datetime import datetime, date, timezone
 from pathlib import Path
 
-from source import load_source, require, validate, CONCEPT, FINISH
+from source import load_source, require, validate, CONCEPT, FINISH, MODULAR, WARM
 from render import render, FIND, COMPARE
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -32,6 +32,14 @@ def plan(root, snapshot, now):
     for row, item in zip(rows, flat):
         require(item == {k: "" if v is None else str(v) for k,v in row.items()}, "CSV/JSON mismatch")
         require(row["price_rub"] == values[row["id"], row["package"]], "Published price mismatch")
+    modular = {(r["id"], r["package"]): r for r in rows if r["technology"] == "модульный"}
+    require(set(modular) == {(slug, pack) for slug in MODULAR | {CONCEPT} for pack in (WARM, FINISH)},
+            "Unexpected modular package set")
+    for key, row in modular.items():
+        require(row["foundation"] == row["assembly"] == "included"
+                and row["delivery"] == row["external_networks"] == "extra"
+                and row["project_source"] == f"https://keystroy.ru/proekty/{key[0]}/",
+                f"Review modular package terms and source: {key}")
     return files, values, changed
 
 
@@ -55,6 +63,14 @@ def check_skills(files, values):
                 require("Найдено 3" in distinct and "proekt-kontur" in distinct, "Model number collision")
             else:
                 text = run("compare_offers.py", "--id", CONCEPT)
+            offers = json.loads(files["prices/offers.json"])
+            for slug in sorted(MODULAR | {CONCEPT}):
+                output = (run("find_houses.py", "--kind", "packages", "--q", slug) if skill == FIND
+                          else run("compare_offers.py", "--id", slug))
+                for row in (r for r in offers if r["id"] == slug):
+                    require(all(row[k] and row[k] in output for k in
+                                ("package", "project_source", "included_details", "limitations")),
+                            f"Missing modular terms in {skill}: {slug} {row['package']}")
             require("индивидуальный расчёт" in text.lower()
                     and str(values[CONCEPT, FINISH]) in text.replace(" ", "").replace("\xa0", ""),
                     f"Missing or ambiguous prices in {skill}")

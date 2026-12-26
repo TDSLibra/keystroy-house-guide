@@ -43,10 +43,14 @@ def main(argv=None):
         else:
             prefix = {"from": "от ", "approx": "около ", "listed": ""}.get(row.get("price_type"), "")
             price = prefix + format(row["price_rub"], ",").replace(",", " ") + " ₽"
-        print("{project} | id={id} | площадь {area} м² | {package} | {price} | проверено {date} | источник {url}".format(
+        print("{project} | id={id} | площадь {area} м² | {package} | {price} | цена проверена {date} | источник {url}".format(
             project=row.get("project", ""), id=row.get("id", ""), area=row.get("inside_m2", "не указана"),
             package=row.get("package", ""), price=price, date=row.get("checked_at", "неизвестно"),
             url=row.get("price_source", "")))
+        print("  Состав пакета:", row.get("included_details") or "уточнить")
+        print("  Доплаты и условия:", row.get("limitations") or "уточнить")
+        if row.get("project_source") and row["project_source"] != row.get("price_source"):
+            print("  Карточка проекта:", row["project_source"])
     return 0
 
 

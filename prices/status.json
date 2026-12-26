@@ -4,9 +4,9 @@
   "numeric_prices": 400,
   "individual": 1,
   "sha256": {
-    "prices/offers.json": "503c605469c5edd1ee02cf717e09a3331cc3c2126a9551050054a8238d0821ad",
-    "prices/offers.csv": "fb450177dad5f4135bc1d29a509270e306d50736a1f4334411b5d1bfd4e17d87",
-    "find-keystroy-houses.zip": "6a6fa9b12d3fcc8eeb4831e1af4b52db2020153a84ac6c2e648afa37a781e96c",
-    "compare-house-offers.zip": "99eff54c34f6729fa29a5b95690e842d934a1ac6f1c120c9dbc1eab768938eb8"
+    "prices/offers.json": "40b224f0b43091a260de7aee51a72195f00207de0a20f72126206c034a00af30",
+    "prices/offers.csv": "1a59c12358fda723daa75f92f2703a7e8437f9979f781dc2ee3e67892691b358",
+    "find-keystroy-houses.zip": "37fa72d328addae9b2eec5036f42ce1c861801087a115db87599fd35f9dd0fac",
+    "compare-house-offers.zip": "87fb0b5ab0b77fb1a7f3d8c8f685a99c3328b0e9509c2137134ab05aefca8ece"
   }
 }

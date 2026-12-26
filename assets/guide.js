@@ -101,7 +101,8 @@ function updateQuestion() {
       : ['https://keystroy.ru/proekty/doma-iz-gazobetona/'];
     return (i ? 'Б. ' : 'А. ') + name + ', ' + item.area + ' м² внутри, ' + item.price
       + '\n' + [primary, ...extras.filter(x => x !== primary)].join('\n')
-      + '\nДата проверки — ' + item.date
+      + (option.value.startsWith('concept-') ? '\n' + item.note + ' Условия проверены 26.12.2026.' : '')
+      + '\nДата проверки цены — ' + item.date
       + (location.hostname === 'tdslibra.github.io' ? ' · ' + new URL('data/' + option.value + '.json', location.href).href : '');
   });
   const same = choices[0].value === choices[1].value;
